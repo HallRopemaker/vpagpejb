@@ -1,0 +1,5783 @@
+{
+ "deals": [
+  {
+   "code": "ГРП-1-108-250905",
+   "deal_ref_key_erp": "4323a66d-6a11-11f1-8bdb-503eaa0f5bf0",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "402b95da-3bba-11f0-8bbb-503eaa0f5bf0"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "402b95da-3bba-11f0-8bbb-503eaa0f5bf0",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "ГРП-1-120-260115",
+   "deal_ref_key_erp": "f8d01eff-423b-11f1-8bd9-b42e991a1961",
+   "order_found": true,
+   "ref_matches": true,
+   "reliable": true,
+   "how_found": "deal_ref_key_erp",
+   "number_1c": "ПК00-000023",
+   "order_ref": "f8d01eff-423b-11f1-8bd9-b42e991a1961",
+   "olymp_guids": [
+    "02c0e17d-a2ab-11f0-8bd3-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [
+    "02c0e17d-a2ab-11f0-8bd3-b42e991a1961"
+   ],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "02c0e17d-a2ab-11f0-8bd3-b42e991a1961",
+     "in_olymp": true,
+     "in_order": true,
+     "order_qty": 7.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами ATD 50×14C.SS.HS.PT.O"
+    }
+   ]
+  },
+  {
+   "code": "ГРП-1-121-260115",
+   "deal_ref_key_erp": "f6f8c3e0-22ac-11f1-8bd7-b42e991a1961",
+   "order_found": true,
+   "ref_matches": true,
+   "reliable": true,
+   "how_found": "deal_ref_key_erp",
+   "number_1c": "ПК00-000015",
+   "order_ref": "f6f8c3e0-22ac-11f1-8bd7-b42e991a1961",
+   "olymp_guids": [
+    "7ee5466b-a340-11f0-8bd3-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 2,
+   "order_guids": [
+    "7ee5466b-a340-11f0-8bd3-b42e991a1961"
+   ],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "7ee5466b-a340-11f0-8bd3-b42e991a1961",
+     "in_olymp": true,
+     "in_order": true,
+     "order_qty": 6.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами ATD 115×25C.DS.HS.PT.O"
+    }
+   ]
+  },
+  {
+   "code": "ГРП-1-125-260312",
+   "deal_ref_key_erp": "a26aaceb-21e8-11f1-8bd7-b42e991a1961",
+   "order_found": true,
+   "ref_matches": true,
+   "reliable": true,
+   "how_found": "deal_ref_key_erp",
+   "number_1c": "ГРП-1-125-2",
+   "order_ref": "a26aaceb-21e8-11f1-8bd7-b42e991a1961",
+   "olymp_guids": [
+    "402b95da-3bba-11f0-8bbb-503eaa0f5bf0"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [
+    "402b95da-3bba-11f0-8bbb-503eaa0f5bf0"
+   ],
+   "move_guids": [
+    "402b95da-3bba-11f0-8bbb-503eaa0f5bf0"
+   ],
+   "guid_rows": [
+    {
+     "guid": "402b95da-3bba-11f0-8bbb-503eaa0f5bf0",
+     "in_olymp": true,
+     "in_order": true,
+     "order_qty": 1.0,
+     "in_move": true,
+     "move_qty": 1.0,
+     "move_docs": [
+      "АТ00-000290"
+     ],
+     "name": "Роботизированный комплекс «Ортез-1» для восстановления локомоторных функций кистей рук по ТУ 26.60.1"
+    }
+   ]
+  },
+  {
+   "code": "ГРП-1-130-260615",
+   "deal_ref_key_erp": "b79ec407-6a30-11f1-8bdb-503eaa0f5bf0",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "7bf35e6c-a341-11f0-8bd3-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "7bf35e6c-a341-11f0-8bd3-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "ГРП-1-69-240620",
+   "deal_ref_key_erp": "3f40ad62-6a11-11f1-8bdb-503eaa0f5bf0",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "402b95da-3bba-11f0-8bbb-503eaa0f5bf0"
+   ],
+   "olymp_no_erp": 1,
+   "olymp_line_count": 2,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "402b95da-3bba-11f0-8bbb-503eaa0f5bf0",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "ГРП-1-74-240725",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "402b95da-3bba-11f0-8bbb-503eaa0f5bf0"
+   ],
+   "olymp_no_erp": 1,
+   "olymp_line_count": 2,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "402b95da-3bba-11f0-8bbb-503eaa0f5bf0",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "ГРП-1-93-250619",
+   "deal_ref_key_erp": "4323a5dd-6a11-11f1-8bdb-503eaa0f5bf0",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "402b95da-3bba-11f0-8bbb-503eaa0f5bf0"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "402b95da-3bba-11f0-8bbb-503eaa0f5bf0",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "ГРП-1-96-250805",
+   "deal_ref_key_erp": "4323a637-6a11-11f1-8bdb-503eaa0f5bf0",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "402b95da-3bba-11f0-8bbb-503eaa0f5bf0"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "402b95da-3bba-11f0-8bbb-503eaa0f5bf0",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "ГРП-1-97-250805",
+   "deal_ref_key_erp": "4323a649-6a11-11f1-8bdb-503eaa0f5bf0",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "402b95da-3bba-11f0-8bbb-503eaa0f5bf0"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "402b95da-3bba-11f0-8bbb-503eaa0f5bf0",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "ГРП-1-98-250805",
+   "deal_ref_key_erp": "4323a65b-6a11-11f1-8bdb-503eaa0f5bf0",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "402b95da-3bba-11f0-8bbb-503eaa0f5bf0"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "402b95da-3bba-11f0-8bbb-503eaa0f5bf0",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "ОПР-3-17-241211",
+   "deal_ref_key_erp": "4323a5b9-6a11-11f1-8bdb-503eaa0f5bf0",
+   "order_found": true,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "prefix:ОПР-3-",
+   "number_1c": "ОПР-3-73-26",
+   "order_ref": "6aee0b39-21f5-11f1-8bd7-b42e991a1961",
+   "olymp_guids": [
+    "402b95da-3bba-11f0-8bbb-503eaa0f5bf0"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [
+    "bfa47aad-d26e-11f0-8bd5-b42e991a1961"
+   ],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "402b95da-3bba-11f0-8bbb-503eaa0f5bf0",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    },
+    {
+     "guid": "bfa47aad-d26e-11f0-8bd5-b42e991a1961",
+     "in_olymp": false,
+     "in_order": true,
+     "order_qty": 1.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Роботизированный комплекс «Ортез-1» для восстановления локомоторных функций кистей рук, регистрацион"
+    }
+   ]
+  },
+  {
+   "code": "ОПР-3-30-250618",
+   "deal_ref_key_erp": "4323a5cb-6a11-11f1-8bdb-503eaa0f5bf0",
+   "order_found": true,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "prefix:ОПР-3-",
+   "number_1c": "ОПР-3-73-26",
+   "order_ref": "6aee0b39-21f5-11f1-8bd7-b42e991a1961",
+   "olymp_guids": [
+    "402b95da-3bba-11f0-8bbb-503eaa0f5bf0"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [
+    "bfa47aad-d26e-11f0-8bd5-b42e991a1961"
+   ],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "402b95da-3bba-11f0-8bbb-503eaa0f5bf0",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    },
+    {
+     "guid": "bfa47aad-d26e-11f0-8bd5-b42e991a1961",
+     "in_olymp": false,
+     "in_order": true,
+     "order_qty": 1.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Роботизированный комплекс «Ортез-1» для восстановления локомоторных функций кистей рук, регистрацион"
+    }
+   ]
+  },
+  {
+   "code": "ОПР-3-31-250623",
+   "deal_ref_key_erp": "4323a5ef-6a11-11f1-8bdb-503eaa0f5bf0",
+   "order_found": true,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "prefix:ОПР-3-",
+   "number_1c": "ОПР-3-73-26",
+   "order_ref": "6aee0b39-21f5-11f1-8bd7-b42e991a1961",
+   "olymp_guids": [
+    "402b95da-3bba-11f0-8bbb-503eaa0f5bf0"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [
+    "bfa47aad-d26e-11f0-8bd5-b42e991a1961"
+   ],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "402b95da-3bba-11f0-8bbb-503eaa0f5bf0",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    },
+    {
+     "guid": "bfa47aad-d26e-11f0-8bd5-b42e991a1961",
+     "in_olymp": false,
+     "in_order": true,
+     "order_qty": 1.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Роботизированный комплекс «Ортез-1» для восстановления локомоторных функций кистей рук, регистрацион"
+    }
+   ]
+  },
+  {
+   "code": "ОПР-3-66-260316",
+   "deal_ref_key_erp": "b7172771-21ec-11f1-8bd7-b42e991a1961",
+   "order_found": true,
+   "ref_matches": true,
+   "reliable": true,
+   "how_found": "deal_ref_key_erp",
+   "number_1c": "АТ00-000011",
+   "order_ref": "b7172771-21ec-11f1-8bd7-b42e991a1961",
+   "olymp_guids": [
+    "402b95da-3bba-11f0-8bbb-503eaa0f5bf0"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [
+    "402b95da-3bba-11f0-8bbb-503eaa0f5bf0"
+   ],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "402b95da-3bba-11f0-8bbb-503eaa0f5bf0",
+     "in_olymp": true,
+     "in_order": true,
+     "order_qty": 1.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Роботизированный комплекс «Ортез-1» для восстановления локомоторных функций кистей рук по ТУ 26.60.1"
+    }
+   ]
+  },
+  {
+   "code": "ОПР-3-67-260316",
+   "deal_ref_key_erp": "6aee0b39-21f5-11f1-8bd7-b42e991a1961",
+   "order_found": true,
+   "ref_matches": true,
+   "reliable": true,
+   "how_found": "deal_ref_key_erp",
+   "number_1c": "ОПР-3-73-26",
+   "order_ref": "6aee0b39-21f5-11f1-8bd7-b42e991a1961",
+   "olymp_guids": [
+    "402b95da-3bba-11f0-8bbb-503eaa0f5bf0"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [
+    "bfa47aad-d26e-11f0-8bd5-b42e991a1961"
+   ],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "402b95da-3bba-11f0-8bbb-503eaa0f5bf0",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    },
+    {
+     "guid": "bfa47aad-d26e-11f0-8bd5-b42e991a1961",
+     "in_olymp": false,
+     "in_order": true,
+     "order_qty": 1.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Роботизированный комплекс «Ортез-1» для восстановления локомоторных функций кистей рук, регистрацион"
+    }
+   ]
+  },
+  {
+   "code": "ОРП-122-240321",
+   "deal_ref_key_erp": "3cc77f40-6a11-11f1-8bdb-503eaa0f5bf0",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "402b95da-3bba-11f0-8bbb-503eaa0f5bf0"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "402b95da-3bba-11f0-8bbb-503eaa0f5bf0",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "ОРП-125-240422",
+   "deal_ref_key_erp": "3f40972a-6a11-11f1-8bdb-503eaa0f5bf0",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "402b95da-3bba-11f0-8bbb-503eaa0f5bf0"
+   ],
+   "olymp_no_erp": 1,
+   "olymp_line_count": 2,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "402b95da-3bba-11f0-8bbb-503eaa0f5bf0",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "ОРП-126-240503",
+   "deal_ref_key_erp": "3f409eec-6a11-11f1-8bdb-503eaa0f5bf0",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "402b95da-3bba-11f0-8bbb-503eaa0f5bf0"
+   ],
+   "olymp_no_erp": 1,
+   "olymp_line_count": 2,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "402b95da-3bba-11f0-8bbb-503eaa0f5bf0",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-1007-260407",
+   "deal_ref_key_erp": "228894cc-34bf-11f1-8bd8-b42e991a1961",
+   "order_found": true,
+   "ref_matches": true,
+   "reliable": true,
+   "how_found": "deal_ref_key_erp",
+   "number_1c": "СКД-1007-26",
+   "order_ref": "228894cc-34bf-11f1-8bd8-b42e991a1961",
+   "olymp_guids": [
+    "9b9e6a16-a2a9-11f0-8bd3-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [
+    "9b9e6a16-a2a9-11f0-8bd3-b42e991a1961"
+   ],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "9b9e6a16-a2a9-11f0-8bd3-b42e991a1961",
+     "in_olymp": true,
+     "in_order": true,
+     "order_qty": 1.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами ATD 50×08C.SS.HS.PT.O"
+    }
+   ]
+  },
+  {
+   "code": "СКД-1016-260420",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "f1d607c5-a2ab-11f0-8bd3-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "f1d607c5-a2ab-11f0-8bd3-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-1029-260506",
+   "deal_ref_key_erp": "93b50e7d-4934-11f1-8bd9-b42e991a1961",
+   "order_found": true,
+   "ref_matches": true,
+   "reliable": true,
+   "how_found": "deal_ref_key_erp",
+   "number_1c": "СКД-1029-26",
+   "order_ref": "93b50e7d-4934-11f1-8bd9-b42e991a1961",
+   "olymp_guids": [
+    "bfb734cd-13a8-11f1-8bd6-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [
+    "bfb734cd-13a8-11f1-8bd6-b42e991a1961"
+   ],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "bfb734cd-13a8-11f1-8bd6-b42e991a1961",
+     "in_olymp": true,
+     "in_order": true,
+     "order_qty": 1.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами ATD 25x05C.SS.HS.PT.O"
+    }
+   ]
+  },
+  {
+   "code": "СКД-1064-260527",
+   "deal_ref_key_erp": "81d9d730-5b56-11f1-8bda-503eaa0f5bf0",
+   "order_found": true,
+   "ref_matches": true,
+   "reliable": true,
+   "how_found": "deal_ref_key_erp",
+   "number_1c": "ПКЦБ-000033",
+   "order_ref": "81d9d730-5b56-11f1-8bda-503eaa0f5bf0",
+   "olymp_guids": [
+    "eda1b8e1-a2ac-11f0-8bd3-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 3,
+   "order_guids": [
+    "eda1b8e1-a2ac-11f0-8bd3-b42e991a1961"
+   ],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "eda1b8e1-a2ac-11f0-8bd3-b42e991a1961",
+     "in_olymp": true,
+     "in_order": true,
+     "order_qty": 14.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами ATD 68x14Т.SS.NH.CS.O (105)"
+    }
+   ]
+  },
+  {
+   "code": "СКД-1073-260602",
+   "deal_ref_key_erp": "c103c121-5e54-11f1-8bda-503eaa0f5bf0",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "402b95da-3bba-11f0-8bbb-503eaa0f5bf0"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "402b95da-3bba-11f0-8bbb-503eaa0f5bf0",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-183-231026",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "c79e5a84-2042-11f0-8bb7-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "c79e5a84-2042-11f0-8bb7-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-190-231110",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [],
+   "olymp_no_erp": 2,
+   "olymp_line_count": 2,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": []
+  },
+  {
+   "code": "СКД-192-231115",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "c79e5a84-2042-11f0-8bb7-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "c79e5a84-2042-11f0-8bb7-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-202-231213",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [],
+   "olymp_no_erp": 7,
+   "olymp_line_count": 7,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": []
+  },
+  {
+   "code": "СКД-204-231214",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "29a2f35e-236a-11f0-8bb8-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "29a2f35e-236a-11f0-8bb8-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-212-240109",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [],
+   "olymp_no_erp": 1,
+   "olymp_line_count": 1,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": []
+  },
+  {
+   "code": "СКД-216-240112",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [],
+   "olymp_no_erp": 3,
+   "olymp_line_count": 3,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": []
+  },
+  {
+   "code": "СКД-217-240112",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "29a2f35e-236a-11f0-8bb8-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "29a2f35e-236a-11f0-8bb8-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-227-240208",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [],
+   "olymp_no_erp": 8,
+   "olymp_line_count": 8,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": []
+  },
+  {
+   "code": "СКД-236-240215",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [],
+   "olymp_no_erp": 8,
+   "olymp_line_count": 8,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": []
+  },
+  {
+   "code": "СКД-240-240226",
+   "deal_ref_key_erp": "3ac06167-6a11-11f1-8bdb-503eaa0f5bf0",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "402b95da-3bba-11f0-8bbb-503eaa0f5bf0"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "402b95da-3bba-11f0-8bbb-503eaa0f5bf0",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-250-240304",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [],
+   "olymp_no_erp": 5,
+   "olymp_line_count": 5,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": []
+  },
+  {
+   "code": "СКД-271-240327",
+   "deal_ref_key_erp": "3cc78f69-6a11-11f1-8bdb-503eaa0f5bf0",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "402b95da-3bba-11f0-8bbb-503eaa0f5bf0"
+   ],
+   "olymp_no_erp": 1,
+   "olymp_line_count": 2,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "402b95da-3bba-11f0-8bbb-503eaa0f5bf0",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-272-240327",
+   "deal_ref_key_erp": "3cc79cc8-6a11-11f1-8bdb-503eaa0f5bf0",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "402b95da-3bba-11f0-8bbb-503eaa0f5bf0"
+   ],
+   "olymp_no_erp": 1,
+   "olymp_line_count": 2,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "402b95da-3bba-11f0-8bbb-503eaa0f5bf0",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-290-240424",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [],
+   "olymp_no_erp": 13,
+   "olymp_line_count": 13,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": []
+  },
+  {
+   "code": "СКД-295-240426",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "29a2f35e-236a-11f0-8bb8-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "29a2f35e-236a-11f0-8bb8-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-296-240426",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [],
+   "olymp_no_erp": 2,
+   "olymp_line_count": 2,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": []
+  },
+  {
+   "code": "СКД-304-240517",
+   "deal_ref_key_erp": "3f40ab3d-6a11-11f1-8bdb-503eaa0f5bf0",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "402b95da-3bba-11f0-8bbb-503eaa0f5bf0"
+   ],
+   "olymp_no_erp": 1,
+   "olymp_line_count": 2,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "402b95da-3bba-11f0-8bbb-503eaa0f5bf0",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-334-240626",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [],
+   "olymp_no_erp": 11,
+   "olymp_line_count": 11,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": []
+  },
+  {
+   "code": "СКД-335-240626",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [],
+   "olymp_no_erp": 9,
+   "olymp_line_count": 9,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": []
+  },
+  {
+   "code": "СКД-340-240627",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "c79e5a84-2042-11f0-8bb7-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "c79e5a84-2042-11f0-8bb7-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-350-240704",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "29a2f35e-236a-11f0-8bb8-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "29a2f35e-236a-11f0-8bb8-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-358-240711",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [],
+   "olymp_no_erp": 3,
+   "olymp_line_count": 3,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": []
+  },
+  {
+   "code": "СКД-359-240711",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "c79e5a84-2042-11f0-8bb7-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "c79e5a84-2042-11f0-8bb7-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-362-240718",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [],
+   "olymp_no_erp": 1,
+   "olymp_line_count": 1,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": []
+  },
+  {
+   "code": "СКД-381-240813",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "c79e5a84-2042-11f0-8bb7-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 16,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "c79e5a84-2042-11f0-8bb7-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-386-240821",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [],
+   "olymp_no_erp": 8,
+   "olymp_line_count": 8,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": []
+  },
+  {
+   "code": "СКД-392-240824",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [],
+   "olymp_no_erp": 7,
+   "olymp_line_count": 7,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": []
+  },
+  {
+   "code": "СКД-398-240830",
+   "deal_ref_key_erp": "3f40ad74-6a11-11f1-8bdb-503eaa0f5bf0",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "402b95da-3bba-11f0-8bbb-503eaa0f5bf0"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "402b95da-3bba-11f0-8bbb-503eaa0f5bf0",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-424-241010",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "29a2f35e-236a-11f0-8bb8-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "29a2f35e-236a-11f0-8bb8-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-439-241028",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "29a2f35e-236a-11f0-8bb8-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "29a2f35e-236a-11f0-8bb8-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-476-241204",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "1d539636-d980-11f0-8bd5-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "1d539636-d980-11f0-8bd5-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-481-241212",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [],
+   "olymp_no_erp": 7,
+   "olymp_line_count": 7,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": []
+  },
+  {
+   "code": "СКД-509-250109",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "87dac3cc-d986-11f0-8bd5-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "87dac3cc-d986-11f0-8bd5-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-514-250114",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "90bfcd7a-cfad-11f0-8bd5-b42e991a1961",
+    "983a17f5-cfad-11f0-8bd5-b42e991a1961",
+    "a687e189-cfad-11f0-8bd5-b42e991a1961",
+    "b3dcd47a-cfad-11f0-8bd5-b42e991a1961",
+    "c0d38a21-cfad-11f0-8bd5-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 5,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "90bfcd7a-cfad-11f0-8bd5-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    },
+    {
+     "guid": "983a17f5-cfad-11f0-8bd5-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    },
+    {
+     "guid": "a687e189-cfad-11f0-8bd5-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    },
+    {
+     "guid": "b3dcd47a-cfad-11f0-8bd5-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    },
+    {
+     "guid": "c0d38a21-cfad-11f0-8bd5-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-530-250128",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "b42200e4-c8f6-11f0-8bd5-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "b42200e4-c8f6-11f0-8bd5-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-540-250206",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "e6420cf3-cfae-11f0-8bd5-b42e991a1961",
+    "eeb1b4c3-cfae-11f0-8bd5-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 2,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "e6420cf3-cfae-11f0-8bd5-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    },
+    {
+     "guid": "eeb1b4c3-cfae-11f0-8bd5-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-543-250210",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [],
+   "olymp_no_erp": 2,
+   "olymp_line_count": 2,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": []
+  },
+  {
+   "code": "СКД-568-250313",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [],
+   "olymp_no_erp": 1,
+   "olymp_line_count": 1,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": []
+  },
+  {
+   "code": "СКД-572-250318",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "29a2f35e-236a-11f0-8bb8-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "29a2f35e-236a-11f0-8bb8-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-601-250415",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "29a2f35e-236a-11f0-8bb8-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "29a2f35e-236a-11f0-8bb8-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-603-250415",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "3a699100-cfad-11f0-8bd5-b42e991a1961",
+    "423da10d-cfad-11f0-8bd5-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 2,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "3a699100-cfad-11f0-8bd5-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    },
+    {
+     "guid": "423da10d-cfad-11f0-8bd5-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-694-250707",
+   "deal_ref_key_erp": "",
+   "order_found": true,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "number:СКД-694-250",
+   "number_1c": "СКД-694-250",
+   "order_ref": "2d65e074-7e99-11f0-8bcc-b42e991a1961",
+   "olymp_guids": [
+    "29a2f35e-236a-11f0-8bb8-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 8,
+   "order_guids": [
+    "29a2f35e-236a-11f0-8bb8-b42e991a1961",
+    "580462e6-236d-11f0-8bb8-b42e991a1961",
+    "a36d0b4d-2335-11f0-8bb8-b42e991a1961"
+   ],
+   "move_guids": [
+    "29a2f35e-236a-11f0-8bb8-b42e991a1961",
+    "580462e6-236d-11f0-8bb8-b42e991a1961"
+   ],
+   "guid_rows": [
+    {
+     "guid": "29a2f35e-236a-11f0-8bb8-b42e991a1961",
+     "in_olymp": true,
+     "in_order": true,
+     "order_qty": 42.0,
+     "in_move": true,
+     "move_qty": 27.0,
+     "move_docs": [
+      "ПК00-000160",
+      "ПК00-000161",
+      "ПК00-000182",
+      "ПК00-000183",
+      "ПК00-000186",
+      "ПК00-000294",
+      "ПК00-000459",
+      "ПК00-000498"
+     ],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами AT Drivе 115х25 SS"
+    },
+    {
+     "guid": "580462e6-236d-11f0-8bb8-b42e991a1961",
+     "in_olymp": false,
+     "in_order": true,
+     "order_qty": 64.0,
+     "in_move": true,
+     "move_qty": 6.0,
+     "move_docs": [
+      "ПК00-000259",
+      "ПК00-000444",
+      "ПК00-000445"
+     ],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами AT Drivе 70х10 SS"
+    },
+    {
+     "guid": "a36d0b4d-2335-11f0-8bb8-b42e991a1961",
+     "in_olymp": false,
+     "in_order": true,
+     "order_qty": 21.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами AT Drivе 85х13 SS"
+    }
+   ]
+  },
+  {
+   "code": "СКД-696-250707",
+   "deal_ref_key_erp": "4323a601-6a11-11f1-8bdb-503eaa0f5bf0",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "402b95da-3bba-11f0-8bbb-503eaa0f5bf0"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "402b95da-3bba-11f0-8bbb-503eaa0f5bf0",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-697-250707",
+   "deal_ref_key_erp": "4323a613-6a11-11f1-8bdb-503eaa0f5bf0",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "402b95da-3bba-11f0-8bbb-503eaa0f5bf0"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "402b95da-3bba-11f0-8bbb-503eaa0f5bf0",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-709-250717",
+   "deal_ref_key_erp": "4323a625-6a11-11f1-8bdb-503eaa0f5bf0",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "402b95da-3bba-11f0-8bbb-503eaa0f5bf0"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "402b95da-3bba-11f0-8bbb-503eaa0f5bf0",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-711-250721",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "29a2f35e-236a-11f0-8bb8-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "29a2f35e-236a-11f0-8bb8-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-719-250730",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "c79e5a84-2042-11f0-8bb7-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "c79e5a84-2042-11f0-8bb7-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-775-250908",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "29a2f35e-236a-11f0-8bb8-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "29a2f35e-236a-11f0-8bb8-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-776-250908",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "c79e5a84-2042-11f0-8bb7-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "c79e5a84-2042-11f0-8bb7-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-789-250917",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "e6420cf3-cfae-11f0-8bd5-b42e991a1961",
+    "eeb1b4c3-cfae-11f0-8bd5-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 2,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "e6420cf3-cfae-11f0-8bd5-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    },
+    {
+     "guid": "eeb1b4c3-cfae-11f0-8bd5-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-792-250919",
+   "deal_ref_key_erp": "494e6947-6a11-11f1-8bdb-503eaa0f5bf0",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "402b95da-3bba-11f0-8bbb-503eaa0f5bf0"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "402b95da-3bba-11f0-8bbb-503eaa0f5bf0",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-795-250924",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "3c759139-9925-11f0-8bd2-b42e991a1961",
+    "7dc50eae-9924-11f0-8bd2-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 2,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "3c759139-9925-11f0-8bd2-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    },
+    {
+     "guid": "7dc50eae-9924-11f0-8bd2-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-799-250926",
+   "deal_ref_key_erp": "77fe865c-21cb-11f1-8bd7-b42e991a1961",
+   "order_found": true,
+   "ref_matches": true,
+   "reliable": true,
+   "how_found": "deal_ref_key_erp",
+   "number_1c": "ПК00-000026",
+   "order_ref": "77fe865c-21cb-11f1-8bd7-b42e991a1961",
+   "olymp_guids": [
+    "3e5546d3-a339-11f0-8bd3-b42e991a1961",
+    "4b948371-a2ae-11f0-8bd3-b42e991a1961",
+    "f1e05619-a33f-11f0-8bd3-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 67,
+   "order_guids": [
+    "3e5546d3-a339-11f0-8bd3-b42e991a1961",
+    "4b948371-a2ae-11f0-8bd3-b42e991a1961",
+    "f1e05619-a33f-11f0-8bd3-b42e991a1961"
+   ],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "3e5546d3-a339-11f0-8bd3-b42e991a1961",
+     "in_olymp": true,
+     "in_order": true,
+     "order_qty": 110.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами ATD 85×13C.SS.NH.PT.O"
+    },
+    {
+     "guid": "4b948371-a2ae-11f0-8bd3-b42e991a1961",
+     "in_olymp": true,
+     "in_order": true,
+     "order_qty": 303.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами ATD 70×10C.SS.NH.PT.O"
+    },
+    {
+     "guid": "f1e05619-a33f-11f0-8bd3-b42e991a1961",
+     "in_olymp": true,
+     "in_order": true,
+     "order_qty": 202.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами ATD 115×25C.SS.NH.PT.O"
+    }
+   ]
+  },
+  {
+   "code": "СКД-804-251001",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "b6fd3860-9e80-11f0-8bd2-b42e991a1961",
+    "c46e64ec-9e80-11f0-8bd2-b42e991a1961",
+    "ca814340-9e80-11f0-8bd2-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 3,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "b6fd3860-9e80-11f0-8bd2-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    },
+    {
+     "guid": "c46e64ec-9e80-11f0-8bd2-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    },
+    {
+     "guid": "ca814340-9e80-11f0-8bd2-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-815-251013",
+   "deal_ref_key_erp": "",
+   "order_found": true,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "number:СКД-815-251",
+   "number_1c": "СКД-815-251",
+   "order_ref": "5fb22c87-bbdb-11f0-8bd3-b42e991a1961",
+   "olymp_guids": [
+    "459d2c31-48f7-11f0-8bbf-503eaa0f5bf0"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 5,
+   "order_guids": [
+    "459d2c31-48f7-11f0-8bbf-503eaa0f5bf0",
+    "ce38011e-b483-11f0-8bd3-b42e991a1961"
+   ],
+   "move_guids": [
+    "459d2c31-48f7-11f0-8bbf-503eaa0f5bf0",
+    "5ae9da62-235a-11f0-8bb8-b42e991a1961",
+    "6d94c5cd-1ea3-11f0-8bb7-b42e991a1961",
+    "ce38011e-b483-11f0-8bd3-b42e991a1961",
+    "d888ef91-a2ac-11f0-8bd3-b42e991a1961"
+   ],
+   "guid_rows": [
+    {
+     "guid": "459d2c31-48f7-11f0-8bbf-503eaa0f5bf0",
+     "in_olymp": true,
+     "in_order": true,
+     "order_qty": 30.0,
+     "in_move": true,
+     "move_qty": 24.0,
+     "move_docs": [
+      "АТ00-000176",
+      "АТ00-000181",
+      "ПК00-000294",
+      "ПК00-000365",
+      "ПК00-000494"
+     ],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами AT Drivе 160х16Т Циклон"
+    },
+    {
+     "guid": "5ae9da62-235a-11f0-8bb8-b42e991a1961",
+     "in_olymp": false,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": true,
+     "move_qty": 6.0,
+     "move_docs": [
+      "ПК00-000274",
+      "ПК00-000365"
+     ],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами AT Drivе 160х16Т"
+    },
+    {
+     "guid": "6d94c5cd-1ea3-11f0-8bb7-b42e991a1961",
+     "in_olymp": false,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": true,
+     "move_qty": 1.0,
+     "move_docs": [
+      "АТ00-000101"
+     ],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами AT Drivе 68х14 SS"
+    },
+    {
+     "guid": "ce38011e-b483-11f0-8bd3-b42e991a1961",
+     "in_olymp": false,
+     "in_order": true,
+     "order_qty": 30.0,
+     "in_move": true,
+     "move_qty": 26.0,
+     "move_docs": [
+      "АТ00-000110",
+      "ПК00-000278",
+      "ПК00-000366",
+      "ПК00-000367",
+      "ПК00-000368",
+      "ПК00-000369",
+      "ПК00-000497"
+     ],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами AT Drive 68х14"
+    },
+    {
+     "guid": "d888ef91-a2ac-11f0-8bd3-b42e991a1961",
+     "in_olymp": false,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": true,
+     "move_qty": 1.0,
+     "move_docs": [
+      "ПК00-000264"
+     ],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами ATD 68x14Т.SS.NH.PT.O"
+    }
+   ]
+  },
+  {
+   "code": "СКД-817-251015",
+   "deal_ref_key_erp": "",
+   "order_found": true,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "number:СКД-817-251",
+   "number_1c": "СКД-817-251",
+   "order_ref": "f8ac61f4-ae2e-11f0-8bd3-b42e991a1961",
+   "olymp_guids": [
+    "29a2f35e-236a-11f0-8bb8-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [
+    "61bd4ce4-a340-11f0-8bd3-b42e991a1961"
+   ],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "29a2f35e-236a-11f0-8bb8-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    },
+    {
+     "guid": "61bd4ce4-a340-11f0-8bd3-b42e991a1961",
+     "in_olymp": false,
+     "in_order": true,
+     "order_qty": 20.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами ATD 115×25C.SP.NH.CS.O"
+    }
+   ]
+  },
+  {
+   "code": "СКД-818-251015",
+   "deal_ref_key_erp": "53bd7652-ae2f-11f0-8bd3-b42e991a1961",
+   "order_found": true,
+   "ref_matches": true,
+   "reliable": true,
+   "how_found": "deal_ref_key_erp",
+   "number_1c": "СКД-818-251",
+   "order_ref": "53bd7652-ae2f-11f0-8bd3-b42e991a1961",
+   "olymp_guids": [
+    "61bd4ce4-a340-11f0-8bd3-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [
+    "61bd4ce4-a340-11f0-8bd3-b42e991a1961"
+   ],
+   "move_guids": [
+    "29a2f35e-236a-11f0-8bb8-b42e991a1961",
+    "4600a433-a340-11f0-8bd3-b42e991a1961"
+   ],
+   "guid_rows": [
+    {
+     "guid": "29a2f35e-236a-11f0-8bb8-b42e991a1961",
+     "in_olymp": false,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": true,
+     "move_qty": 10.0,
+     "move_docs": [
+      "ПК00-000257"
+     ],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами AT Drivе 115х25 SS"
+    },
+    {
+     "guid": "4600a433-a340-11f0-8bd3-b42e991a1961",
+     "in_olymp": false,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": true,
+     "move_qty": 10.0,
+     "move_docs": [
+      "ПК00-000257"
+     ],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами ATD 115×25C.SP.NH.PT.O"
+    },
+    {
+     "guid": "61bd4ce4-a340-11f0-8bd3-b42e991a1961",
+     "in_olymp": true,
+     "in_order": true,
+     "order_qty": 20.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами ATD 115×25C.SP.NH.CS.O"
+    }
+   ]
+  },
+  {
+   "code": "СКД-819-251015",
+   "deal_ref_key_erp": "f90196db-60cb-11f1-8bdb-503eaa0f5bf0",
+   "order_found": true,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "number:СКД-819-251",
+   "number_1c": "СКД-819-251",
+   "order_ref": "905b8e34-ae2f-11f0-8bd3-b42e991a1961",
+   "olymp_guids": [
+    "4600a433-a340-11f0-8bd3-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [
+    "4600a433-a340-11f0-8bd3-b42e991a1961"
+   ],
+   "move_guids": [
+    "4600a433-a340-11f0-8bd3-b42e991a1961"
+   ],
+   "guid_rows": [
+    {
+     "guid": "4600a433-a340-11f0-8bd3-b42e991a1961",
+     "in_olymp": true,
+     "in_order": true,
+     "order_qty": 20.0,
+     "in_move": true,
+     "move_qty": 20.0,
+     "move_docs": [
+      "ПК00-000273"
+     ],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами ATD 115×25C.SP.NH.PT.O"
+    }
+   ]
+  },
+  {
+   "code": "СКД-820-251015",
+   "deal_ref_key_erp": "9984a901-186b-11f1-8bd6-b42e991a1961",
+   "order_found": true,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "number:СКД-820-251",
+   "number_1c": "СКД-820-251",
+   "order_ref": "c58ec622-ae2f-11f0-8bd3-b42e991a1961",
+   "olymp_guids": [
+    "4600a433-a340-11f0-8bd3-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 2,
+   "order_guids": [
+    "61bd4ce4-a340-11f0-8bd3-b42e991a1961"
+   ],
+   "move_guids": [
+    "61bd4ce4-a340-11f0-8bd3-b42e991a1961"
+   ],
+   "guid_rows": [
+    {
+     "guid": "4600a433-a340-11f0-8bd3-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    },
+    {
+     "guid": "61bd4ce4-a340-11f0-8bd3-b42e991a1961",
+     "in_olymp": false,
+     "in_order": true,
+     "order_qty": 20.0,
+     "in_move": true,
+     "move_qty": 20.0,
+     "move_docs": [
+      "АТ00-000155",
+      "АТ00-000175",
+      "АТ00-000226",
+      "АТ00-000242"
+     ],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами ATD 115×25C.SP.NH.CS.O"
+    }
+   ]
+  },
+  {
+   "code": "СКД-821-251015",
+   "deal_ref_key_erp": "7d398af8-21ca-11f1-8bd7-b42e991a1961",
+   "order_found": true,
+   "ref_matches": true,
+   "reliable": true,
+   "how_found": "deal_ref_key_erp",
+   "number_1c": "АТ00-000024",
+   "order_ref": "7d398af8-21ca-11f1-8bd7-b42e991a1961",
+   "olymp_guids": [
+    "4600a433-a340-11f0-8bd3-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 3,
+   "order_guids": [
+    "29a2f35e-236a-11f0-8bb8-b42e991a1961"
+   ],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "29a2f35e-236a-11f0-8bb8-b42e991a1961",
+     "in_olymp": false,
+     "in_order": true,
+     "order_qty": 20.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами AT Drivе 115х25 SS"
+    },
+    {
+     "guid": "4600a433-a340-11f0-8bd3-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-822-251015",
+   "deal_ref_key_erp": "a717fd8f-22c9-11f1-8bd7-b42e991a1961",
+   "order_found": true,
+   "ref_matches": true,
+   "reliable": true,
+   "how_found": "deal_ref_key_erp",
+   "number_1c": "АТ00-000026",
+   "order_ref": "a717fd8f-22c9-11f1-8bd7-b42e991a1961",
+   "olymp_guids": [
+    "61bd4ce4-a340-11f0-8bd3-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 4,
+   "order_guids": [
+    "29a2f35e-236a-11f0-8bb8-b42e991a1961"
+   ],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "29a2f35e-236a-11f0-8bb8-b42e991a1961",
+     "in_olymp": false,
+     "in_order": true,
+     "order_qty": 20.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами AT Drivе 115х25 SS"
+    },
+    {
+     "guid": "61bd4ce4-a340-11f0-8bd3-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-823-251015",
+   "deal_ref_key_erp": "82d8b800-2c3f-11f1-8bd7-b42e991a1961",
+   "order_found": true,
+   "ref_matches": true,
+   "reliable": true,
+   "how_found": "deal_ref_key_erp",
+   "number_1c": "АТ00-000028",
+   "order_ref": "82d8b800-2c3f-11f1-8bd7-b42e991a1961",
+   "olymp_guids": [
+    "4600a433-a340-11f0-8bd3-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 5,
+   "order_guids": [
+    "4600a433-a340-11f0-8bd3-b42e991a1961"
+   ],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "4600a433-a340-11f0-8bd3-b42e991a1961",
+     "in_olymp": true,
+     "in_order": true,
+     "order_qty": 7.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами ATD 115×25C.SP.NH.PT.O"
+    }
+   ]
+  },
+  {
+   "code": "СКД-825-251015",
+   "deal_ref_key_erp": "0dd393a3-60cd-11f1-8bdb-503eaa0f5bf0",
+   "order_found": true,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "number:СКД-825-251",
+   "number_1c": "СКД-825-251",
+   "order_ref": "c25521d0-ae30-11f0-8bd3-b42e991a1961",
+   "olymp_guids": [
+    "b2f8063e-a339-11f0-8bd3-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [
+    "9d7bd517-a339-11f0-8bd3-b42e991a1961"
+   ],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "9d7bd517-a339-11f0-8bd3-b42e991a1961",
+     "in_olymp": false,
+     "in_order": true,
+     "order_qty": 20.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами ATD 85×13C.SP.NH.PT.O"
+    },
+    {
+     "guid": "b2f8063e-a339-11f0-8bd3-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-826-251015",
+   "deal_ref_key_erp": "d09a6533-60cc-11f1-8bdb-503eaa0f5bf0",
+   "order_found": true,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "number:СКД-826-251",
+   "number_1c": "СКД-826-251",
+   "order_ref": "e4dd25cc-ae30-11f0-8bd3-b42e991a1961",
+   "olymp_guids": [
+    "b2f8063e-a339-11f0-8bd3-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 3,
+   "order_guids": [
+    "b2f8063e-a339-11f0-8bd3-b42e991a1961"
+   ],
+   "move_guids": [
+    "9d7bd517-a339-11f0-8bd3-b42e991a1961"
+   ],
+   "guid_rows": [
+    {
+     "guid": "9d7bd517-a339-11f0-8bd3-b42e991a1961",
+     "in_olymp": false,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": true,
+     "move_qty": 28.0,
+     "move_docs": [
+      "ПК00-000322",
+      "ПК00-000413",
+      "ПК00-000428"
+     ],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами ATD 85×13C.SP.NH.PT.O"
+    },
+    {
+     "guid": "b2f8063e-a339-11f0-8bd3-b42e991a1961",
+     "in_olymp": true,
+     "in_order": true,
+     "order_qty": 20.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами ATD 85×13C.SP.NH.CS.O"
+    }
+   ]
+  },
+  {
+   "code": "СКД-827-251015",
+   "deal_ref_key_erp": "0afe2827-58a7-11f1-8bda-503eaa0f5bf0",
+   "order_found": true,
+   "ref_matches": true,
+   "reliable": true,
+   "how_found": "deal_ref_key_erp",
+   "number_1c": "АТЦБ-000002",
+   "order_ref": "0afe2827-58a7-11f1-8bda-503eaa0f5bf0",
+   "olymp_guids": [
+    "b2f8063e-a339-11f0-8bd3-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 2,
+   "order_guids": [
+    "b2f8063e-a339-11f0-8bd3-b42e991a1961"
+   ],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "b2f8063e-a339-11f0-8bd3-b42e991a1961",
+     "in_olymp": true,
+     "in_order": true,
+     "order_qty": 19.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами ATD 85×13C.SP.NH.CS.O"
+    }
+   ]
+  },
+  {
+   "code": "СКД-828-251015",
+   "deal_ref_key_erp": "600c579f-21cb-11f1-8bd7-b42e991a1961",
+   "order_found": true,
+   "ref_matches": true,
+   "reliable": true,
+   "how_found": "deal_ref_key_erp",
+   "number_1c": "АТ00-000025",
+   "order_ref": "600c579f-21cb-11f1-8bd7-b42e991a1961",
+   "olymp_guids": [
+    "b2f8063e-a339-11f0-8bd3-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 5,
+   "order_guids": [
+    "06d28302-1003-11ee-8b5b-b42e991a1961"
+   ],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "06d28302-1003-11ee-8b5b-b42e991a1961",
+     "in_olymp": false,
+     "in_order": true,
+     "order_qty": 20.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    },
+    {
+     "guid": "b2f8063e-a339-11f0-8bd3-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-829-251015",
+   "deal_ref_key_erp": "eb461379-27ea-11f1-8bd7-b42e991a1961",
+   "order_found": true,
+   "ref_matches": true,
+   "reliable": true,
+   "how_found": "deal_ref_key_erp",
+   "number_1c": "АТ00-000027",
+   "order_ref": "eb461379-27ea-11f1-8bd7-b42e991a1961",
+   "olymp_guids": [
+    "b2f8063e-a339-11f0-8bd3-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [
+    "06d28302-1003-11ee-8b5b-b42e991a1961"
+   ],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "06d28302-1003-11ee-8b5b-b42e991a1961",
+     "in_olymp": false,
+     "in_order": true,
+     "order_qty": 20.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    },
+    {
+     "guid": "b2f8063e-a339-11f0-8bd3-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-830-251015",
+   "deal_ref_key_erp": "4e69c3f0-2e6b-11f1-8bd8-b42e991a1961",
+   "order_found": true,
+   "ref_matches": true,
+   "reliable": true,
+   "how_found": "deal_ref_key_erp",
+   "number_1c": "АТ00-000030",
+   "order_ref": "4e69c3f0-2e6b-11f1-8bd8-b42e991a1961",
+   "olymp_guids": [
+    "b2f8063e-a339-11f0-8bd3-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 2,
+   "order_guids": [
+    "06d28302-1003-11ee-8b5b-b42e991a1961"
+   ],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "06d28302-1003-11ee-8b5b-b42e991a1961",
+     "in_olymp": false,
+     "in_order": true,
+     "order_qty": 10.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    },
+    {
+     "guid": "b2f8063e-a339-11f0-8bd3-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-838-251021",
+   "deal_ref_key_erp": "d2e591de-60cb-11f1-8bdb-503eaa0f5bf0",
+   "order_found": true,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "number:СКД-838-251",
+   "number_1c": "СКД-838-251",
+   "order_ref": "0a9b7e35-bb9f-11f0-8bd3-b42e991a1961",
+   "olymp_guids": [
+    "4600a433-a340-11f0-8bd3-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [
+    "61bd4ce4-a340-11f0-8bd3-b42e991a1961"
+   ],
+   "move_guids": [
+    "4600a433-a340-11f0-8bd3-b42e991a1961",
+    "61bd4ce4-a340-11f0-8bd3-b42e991a1961"
+   ],
+   "guid_rows": [
+    {
+     "guid": "4600a433-a340-11f0-8bd3-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": true,
+     "move_qty": 2.0,
+     "move_docs": [
+      "ПК00-000506"
+     ],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами ATD 115×25C.SP.NH.PT.O"
+    },
+    {
+     "guid": "61bd4ce4-a340-11f0-8bd3-b42e991a1961",
+     "in_olymp": false,
+     "in_order": true,
+     "order_qty": 2.0,
+     "in_move": true,
+     "move_qty": 2.0,
+     "move_docs": [
+      "ПК00-000317"
+     ],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами ATD 115×25C.SP.NH.CS.O"
+    }
+   ]
+  },
+  {
+   "code": "СКД-841-251023",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "29a2f35e-236a-11f0-8bb8-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "29a2f35e-236a-11f0-8bb8-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-853-251106",
+   "deal_ref_key_erp": "12984428-60cf-11f1-8bdb-503eaa0f5bf0",
+   "order_found": true,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "number:СКД-853-251",
+   "number_1c": "СКД-853-251",
+   "order_ref": "e43d0d9b-bbe0-11f0-8bd3-b42e991a1961",
+   "olymp_guids": [
+    "2be0b9e1-a2ab-11f0-8bd3-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 3,
+   "order_guids": [
+    "2be0b9e1-a2ab-11f0-8bd3-b42e991a1961"
+   ],
+   "move_guids": [
+    "2be0b9e1-a2ab-11f0-8bd3-b42e991a1961"
+   ],
+   "guid_rows": [
+    {
+     "guid": "2be0b9e1-a2ab-11f0-8bd3-b42e991a1961",
+     "in_olymp": true,
+     "in_order": true,
+     "order_qty": 9.0,
+     "in_move": true,
+     "move_qty": 9.0,
+     "move_docs": [
+      "ПК00-000224",
+      "ПК00-000282"
+     ],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами ATD 50×14C.SS.NH.PT.O"
+    }
+   ]
+  },
+  {
+   "code": "СКД-858-251112",
+   "deal_ref_key_erp": "",
+   "order_found": true,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "number:СКД-858-251",
+   "number_1c": "СКД-858-251",
+   "order_ref": "f0b4d33a-bfbc-11f0-8bd5-b42e991a1961",
+   "olymp_guids": [
+    "c79e5a84-2042-11f0-8bb7-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [
+    "9b9e6a16-a2a9-11f0-8bd3-b42e991a1961"
+   ],
+   "move_guids": [
+    "9b9e6a16-a2a9-11f0-8bd3-b42e991a1961"
+   ],
+   "guid_rows": [
+    {
+     "guid": "9b9e6a16-a2a9-11f0-8bd3-b42e991a1961",
+     "in_olymp": false,
+     "in_order": true,
+     "order_qty": 2.0,
+     "in_move": true,
+     "move_qty": 2.0,
+     "move_docs": [
+      "АТ00-000228"
+     ],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами ATD 50×08C.SS.HS.PT.O"
+    },
+    {
+     "guid": "c79e5a84-2042-11f0-8bb7-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-859-251112",
+   "deal_ref_key_erp": "",
+   "order_found": true,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "number:СКД-859-251",
+   "number_1c": "СКД-859-251",
+   "order_ref": "74f43c84-bfbe-11f0-8bd5-b42e991a1961",
+   "olymp_guids": [
+    "c79e5a84-2042-11f0-8bb7-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [
+    "9b9e6a16-a2a9-11f0-8bd3-b42e991a1961"
+   ],
+   "move_guids": [
+    "9b9e6a16-a2a9-11f0-8bd3-b42e991a1961"
+   ],
+   "guid_rows": [
+    {
+     "guid": "9b9e6a16-a2a9-11f0-8bd3-b42e991a1961",
+     "in_olymp": false,
+     "in_order": true,
+     "order_qty": 1.0,
+     "in_move": true,
+     "move_qty": 1.0,
+     "move_docs": [
+      "АТ00-000228"
+     ],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами ATD 50×08C.SS.HS.PT.O"
+    },
+    {
+     "guid": "c79e5a84-2042-11f0-8bb7-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-860-251112",
+   "deal_ref_key_erp": "d92d6340-2dcd-11f1-8bd8-b42e991a1961",
+   "order_found": true,
+   "ref_matches": true,
+   "reliable": true,
+   "how_found": "deal_ref_key_erp",
+   "number_1c": "АТ00-000029",
+   "order_ref": "d92d6340-2dcd-11f1-8bd8-b42e991a1961",
+   "olymp_guids": [
+    "9b9e6a16-a2a9-11f0-8bd3-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [
+    "9b9e6a16-a2a9-11f0-8bd3-b42e991a1961"
+   ],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "9b9e6a16-a2a9-11f0-8bd3-b42e991a1961",
+     "in_olymp": true,
+     "in_order": true,
+     "order_qty": 1.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами ATD 50×08C.SS.HS.PT.O"
+    }
+   ]
+  },
+  {
+   "code": "СКД-861-251113",
+   "deal_ref_key_erp": "934c7e6c-60cf-11f1-8bdb-503eaa0f5bf0",
+   "order_found": true,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "number:СКД-861-251",
+   "number_1c": "СКД-861-251",
+   "order_ref": "ceafbc09-c05a-11f0-8bd5-b42e991a1961",
+   "olymp_guids": [
+    "9b9e6a16-a2a9-11f0-8bd3-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [
+    "9b9e6a16-a2a9-11f0-8bd3-b42e991a1961"
+   ],
+   "move_guids": [
+    "9b9e6a16-a2a9-11f0-8bd3-b42e991a1961"
+   ],
+   "guid_rows": [
+    {
+     "guid": "9b9e6a16-a2a9-11f0-8bd3-b42e991a1961",
+     "in_olymp": true,
+     "in_order": true,
+     "order_qty": 2.0,
+     "in_move": true,
+     "move_qty": 2.0,
+     "move_docs": [
+      "ПК00-000299"
+     ],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами ATD 50×08C.SS.HS.PT.O"
+    }
+   ]
+  },
+  {
+   "code": "СКД-873-251128",
+   "deal_ref_key_erp": "6aa30b2e-3af9-11f1-8bd9-b42e991a1961",
+   "order_found": true,
+   "ref_matches": true,
+   "reliable": true,
+   "how_found": "deal_ref_key_erp",
+   "number_1c": "ПК00-000027",
+   "order_ref": "6aa30b2e-3af9-11f1-8bd9-b42e991a1961",
+   "olymp_guids": [
+    "167eba47-a349-11f0-8bd3-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 3,
+   "order_guids": [
+    "167eba47-a349-11f0-8bd3-b42e991a1961"
+   ],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "167eba47-a349-11f0-8bd3-b42e991a1961",
+     "in_olymp": true,
+     "in_order": true,
+     "order_qty": 4.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами ATD 200×50Т.SS.NH.CS.O"
+    }
+   ]
+  },
+  {
+   "code": "СКД-884-251209",
+   "deal_ref_key_erp": "494e6959-6a11-11f1-8bdb-503eaa0f5bf0",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "402b95da-3bba-11f0-8bbb-503eaa0f5bf0"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "402b95da-3bba-11f0-8bbb-503eaa0f5bf0",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-885-251210",
+   "deal_ref_key_erp": "872be35f-60ce-11f1-8bdb-503eaa0f5bf0",
+   "order_found": true,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "number:СКД-885-251",
+   "number_1c": "СКД-885-251",
+   "order_ref": "fc94cf03-db17-11f0-8bd5-b42e991a1961",
+   "olymp_guids": [
+    "d888ef91-a2ac-11f0-8bd3-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [
+    "d888ef91-a2ac-11f0-8bd3-b42e991a1961"
+   ],
+   "move_guids": [
+    "d888ef91-a2ac-11f0-8bd3-b42e991a1961"
+   ],
+   "guid_rows": [
+    {
+     "guid": "d888ef91-a2ac-11f0-8bd3-b42e991a1961",
+     "in_olymp": true,
+     "in_order": true,
+     "order_qty": 4.0,
+     "in_move": true,
+     "move_qty": 4.0,
+     "move_docs": [
+      "ПК00-000370"
+     ],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами ATD 68x14Т.SS.NH.PT.O"
+    }
+   ]
+  },
+  {
+   "code": "СКД-889-251212",
+   "deal_ref_key_erp": "9382a064-42d5-11f1-8bd9-b42e991a1961",
+   "order_found": true,
+   "ref_matches": true,
+   "reliable": true,
+   "how_found": "deal_ref_key_erp",
+   "number_1c": "ПК00-000028",
+   "order_ref": "9382a064-42d5-11f1-8bd9-b42e991a1961",
+   "olymp_guids": [
+    "f9cfb949-9f46-11f0-8bd2-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 8,
+   "order_guids": [
+    "f9cfb949-9f46-11f0-8bd2-b42e991a1961"
+   ],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "f9cfb949-9f46-11f0-8bd2-b42e991a1961",
+     "in_olymp": true,
+     "in_order": true,
+     "order_qty": 7.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами ATD 38×06C.SS.NH.PT.O"
+    }
+   ]
+  },
+  {
+   "code": "СКД-910-260115",
+   "deal_ref_key_erp": "ca7395c9-27e9-11f1-8bd7-b42e991a1961",
+   "order_found": true,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "number:СКД-910-260",
+   "number_1c": "СКД-910-260",
+   "order_ref": "371615f5-fc13-11f0-8bd6-b42e991a1961",
+   "olymp_guids": [
+    "4f02787c-a341-11f0-8bd3-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [
+    "4f02787c-a341-11f0-8bd3-b42e991a1961"
+   ],
+   "move_guids": [
+    "4f02787c-a341-11f0-8bd3-b42e991a1961"
+   ],
+   "guid_rows": [
+    {
+     "guid": "4f02787c-a341-11f0-8bd3-b42e991a1961",
+     "in_olymp": true,
+     "in_order": true,
+     "order_qty": 1.0,
+     "in_move": true,
+     "move_qty": 1.0,
+     "move_docs": [
+      "АТ00-000341"
+     ],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами ATD 115×50C.SS.HS.PT.O"
+    }
+   ]
+  },
+  {
+   "code": "СКД-912-260116",
+   "deal_ref_key_erp": "fd31e024-42de-11f1-8bd9-b42e991a1961",
+   "order_found": true,
+   "ref_matches": true,
+   "reliable": true,
+   "how_found": "deal_ref_key_erp",
+   "number_1c": "ПК00-000024",
+   "order_ref": "fd31e024-42de-11f1-8bd9-b42e991a1961",
+   "olymp_guids": [
+    "fd7707fa-5973-11f0-8bc1-503eaa0f5bf0"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [
+    "176fbac7-ab3e-11f0-8bd3-b42e991a1961"
+   ],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "176fbac7-ab3e-11f0-8bd3-b42e991a1961",
+     "in_olymp": false,
+     "in_order": true,
+     "order_qty": 26.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами AT Drivе 68х14 (ГП)"
+    },
+    {
+     "guid": "fd7707fa-5973-11f0-8bc1-503eaa0f5bf0",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-913-260116",
+   "deal_ref_key_erp": "78831da6-fc1b-11f0-8bd6-b42e991a1961",
+   "order_found": true,
+   "ref_matches": true,
+   "reliable": true,
+   "how_found": "deal_ref_key_erp",
+   "number_1c": "СКД-913-260",
+   "order_ref": "78831da6-fc1b-11f0-8bd6-b42e991a1961",
+   "olymp_guids": [
+    "2be0b9e1-a2ab-11f0-8bd3-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [
+    "2be0b9e1-a2ab-11f0-8bd3-b42e991a1961"
+   ],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "2be0b9e1-a2ab-11f0-8bd3-b42e991a1961",
+     "in_olymp": true,
+     "in_order": true,
+     "order_qty": 21.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами ATD 50×14C.SS.NH.PT.O"
+    }
+   ]
+  },
+  {
+   "code": "СКД-914-260119",
+   "deal_ref_key_erp": "6279d19e-4450-11f1-8bd9-b42e991a1961",
+   "order_found": true,
+   "ref_matches": true,
+   "reliable": true,
+   "how_found": "deal_ref_key_erp",
+   "number_1c": "ПК00-000027",
+   "order_ref": "6279d19e-4450-11f1-8bd9-b42e991a1961",
+   "olymp_guids": [
+    "02c0e17d-a2ab-11f0-8bd3-b42e991a1961",
+    "1ee461b0-a2ae-11f0-8bd3-b42e991a1961",
+    "2e1906ce-a338-11f0-8bd3-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 5,
+   "order_guids": [
+    "02c0e17d-a2ab-11f0-8bd3-b42e991a1961",
+    "1ee461b0-a2ae-11f0-8bd3-b42e991a1961",
+    "2e1906ce-a338-11f0-8bd3-b42e991a1961"
+   ],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "02c0e17d-a2ab-11f0-8bd3-b42e991a1961",
+     "in_olymp": true,
+     "in_order": true,
+     "order_qty": 2.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами ATD 50×14C.SS.HS.PT.O"
+    },
+    {
+     "guid": "1ee461b0-a2ae-11f0-8bd3-b42e991a1961",
+     "in_olymp": true,
+     "in_order": true,
+     "order_qty": 1.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами ATD 70×10C.SS.HS.PT.O"
+    },
+    {
+     "guid": "2e1906ce-a338-11f0-8bd3-b42e991a1961",
+     "in_olymp": true,
+     "in_order": true,
+     "order_qty": 2.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами ATD 85×13C.SS.HS.PT.O"
+    }
+   ]
+  },
+  {
+   "code": "СКД-915-260120",
+   "deal_ref_key_erp": "d5c042b4-2ca3-11f1-8bd8-b42e991a1961",
+   "order_found": true,
+   "ref_matches": true,
+   "reliable": true,
+   "how_found": "deal_ref_key_erp",
+   "number_1c": "АТ00-000014",
+   "order_ref": "d5c042b4-2ca3-11f1-8bd8-b42e991a1961",
+   "olymp_guids": [
+    "2be0b9e1-a2ab-11f0-8bd3-b42e991a1961",
+    "4b948371-a2ae-11f0-8bd3-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 2,
+   "order_guids": [
+    "2be0b9e1-a2ab-11f0-8bd3-b42e991a1961",
+    "4b948371-a2ae-11f0-8bd3-b42e991a1961"
+   ],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "2be0b9e1-a2ab-11f0-8bd3-b42e991a1961",
+     "in_olymp": true,
+     "in_order": true,
+     "order_qty": 10.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами ATD 50×14C.SS.NH.PT.O"
+    },
+    {
+     "guid": "4b948371-a2ae-11f0-8bd3-b42e991a1961",
+     "in_olymp": true,
+     "in_order": true,
+     "order_qty": 11.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами ATD 70×10C.SS.NH.PT.O"
+    }
+   ]
+  },
+  {
+   "code": "СКД-917-260121",
+   "deal_ref_key_erp": "0e8dfdaa-4450-11f1-8bd9-b42e991a1961",
+   "order_found": true,
+   "ref_matches": true,
+   "reliable": true,
+   "how_found": "deal_ref_key_erp",
+   "number_1c": "ПК00-000026",
+   "order_ref": "0e8dfdaa-4450-11f1-8bd9-b42e991a1961",
+   "olymp_guids": [
+    "33ecff06-a2aa-11f0-8bd3-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 3,
+   "order_guids": [
+    "33ecff06-a2aa-11f0-8bd3-b42e991a1961"
+   ],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "33ecff06-a2aa-11f0-8bd3-b42e991a1961",
+     "in_olymp": true,
+     "in_order": true,
+     "order_qty": 5.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами ATD 50×08C.SP.NH.PT.O"
+    }
+   ]
+  },
+  {
+   "code": "СКД-921-260123",
+   "deal_ref_key_erp": "fe008826-fc1a-11f0-8bd6-b42e991a1961",
+   "order_found": true,
+   "ref_matches": true,
+   "reliable": true,
+   "how_found": "deal_ref_key_erp",
+   "number_1c": "СКД-921-260",
+   "order_ref": "fe008826-fc1a-11f0-8bd6-b42e991a1961",
+   "olymp_guids": [
+    "ab4e0f32-a341-11f0-8bd3-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [
+    "ab4e0f32-a341-11f0-8bd3-b42e991a1961"
+   ],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "ab4e0f32-a341-11f0-8bd3-b42e991a1961",
+     "in_olymp": true,
+     "in_order": true,
+     "order_qty": 19.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами ATD 115×50C.SP.HS.PT.O"
+    }
+   ]
+  },
+  {
+   "code": "СКД-922-260123",
+   "deal_ref_key_erp": "f95758ca-42e9-11f1-8bd9-b42e991a1961",
+   "order_found": true,
+   "ref_matches": true,
+   "reliable": true,
+   "how_found": "deal_ref_key_erp",
+   "number_1c": "АТЦБ-000019",
+   "order_ref": "f95758ca-42e9-11f1-8bd9-b42e991a1961",
+   "olymp_guids": [
+    "459d2c31-48f7-11f0-8bbf-503eaa0f5bf0"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [
+    "459d2c31-48f7-11f0-8bbf-503eaa0f5bf0"
+   ],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "459d2c31-48f7-11f0-8bbf-503eaa0f5bf0",
+     "in_olymp": true,
+     "in_order": true,
+     "order_qty": 1.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами AT Drivе 160х16Т Циклон"
+    }
+   ]
+  },
+  {
+   "code": "СКД-930-260202",
+   "deal_ref_key_erp": "",
+   "order_found": false,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "",
+   "number_1c": "",
+   "order_ref": "",
+   "olymp_guids": [
+    "3e5546d3-a339-11f0-8bd3-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "3e5546d3-a339-11f0-8bd3-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-936-260206",
+   "deal_ref_key_erp": "7d015935-4451-11f1-8bd9-b42e991a1961",
+   "order_found": true,
+   "ref_matches": true,
+   "reliable": true,
+   "how_found": "deal_ref_key_erp",
+   "number_1c": "ПК00-000028",
+   "order_ref": "7d015935-4451-11f1-8bd9-b42e991a1961",
+   "olymp_guids": [
+    "f1e05619-a33f-11f0-8bd3-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [
+    "f1e05619-a33f-11f0-8bd3-b42e991a1961"
+   ],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "f1e05619-a33f-11f0-8bd3-b42e991a1961",
+     "in_olymp": true,
+     "in_order": true,
+     "order_qty": 2.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами ATD 115×25C.SS.NH.PT.O"
+    }
+   ]
+  },
+  {
+   "code": "СКД-937-260206",
+   "deal_ref_key_erp": "98315e52-4451-11f1-8bd9-b42e991a1961",
+   "order_found": true,
+   "ref_matches": true,
+   "reliable": true,
+   "how_found": "deal_ref_key_erp",
+   "number_1c": "ПК00-000029",
+   "order_ref": "98315e52-4451-11f1-8bd9-b42e991a1961",
+   "olymp_guids": [
+    "459d2c31-48f7-11f0-8bbf-503eaa0f5bf0"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 2,
+   "order_guids": [
+    "459d2c31-48f7-11f0-8bbf-503eaa0f5bf0"
+   ],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "459d2c31-48f7-11f0-8bbf-503eaa0f5bf0",
+     "in_olymp": true,
+     "in_order": true,
+     "order_qty": 4.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами AT Drivе 160х16Т Циклон"
+    }
+   ]
+  },
+  {
+   "code": "СКД-938-260209",
+   "deal_ref_key_erp": "fe336105-318e-11f1-8bd8-b42e991a1961",
+   "order_found": true,
+   "ref_matches": true,
+   "reliable": true,
+   "how_found": "deal_ref_key_erp",
+   "number_1c": "ПК00-000021",
+   "order_ref": "fe336105-318e-11f1-8bd8-b42e991a1961",
+   "olymp_guids": [
+    "eda1b8e1-a2ac-11f0-8bd3-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [
+    "eda1b8e1-a2ac-11f0-8bd3-b42e991a1961"
+   ],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "eda1b8e1-a2ac-11f0-8bd3-b42e991a1961",
+     "in_olymp": true,
+     "in_order": true,
+     "order_qty": 10.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами ATD 68x14Т.SS.NH.CS.O (105)"
+    }
+   ]
+  },
+  {
+   "code": "СКД-944-260210",
+   "deal_ref_key_erp": "6e001dbb-318e-11f1-8bd8-b42e991a1961",
+   "order_found": true,
+   "ref_matches": true,
+   "reliable": true,
+   "how_found": "deal_ref_key_erp",
+   "number_1c": "АТ00-000031",
+   "order_ref": "6e001dbb-318e-11f1-8bd8-b42e991a1961",
+   "olymp_guids": [
+    "ed7c3f6b-005e-11f1-8bd6-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 2,
+   "order_guids": [
+    "7896b4a6-ce8b-11f0-8bd5-b42e991a1961"
+   ],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "7896b4a6-ce8b-11f0-8bd5-b42e991a1961",
+     "in_olymp": false,
+     "in_order": true,
+     "order_qty": 12.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами ATD 80x05"
+    },
+    {
+     "guid": "ed7c3f6b-005e-11f1-8bd6-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    }
+   ]
+  },
+  {
+   "code": "СКД-955-260218",
+   "deal_ref_key_erp": "b26b08c6-0d7b-11f1-8bd6-b42e991a1961",
+   "order_found": true,
+   "ref_matches": true,
+   "reliable": true,
+   "how_found": "deal_ref_key_erp",
+   "number_1c": "СКД-955-260",
+   "order_ref": "b26b08c6-0d7b-11f1-8bd6-b42e991a1961",
+   "olymp_guids": [
+    "6d94c5cd-1ea3-11f0-8bb7-b42e991a1961",
+    "fd7707fa-5973-11f0-8bc1-503eaa0f5bf0"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 23,
+   "order_guids": [
+    "fd7707fa-5973-11f0-8bc1-503eaa0f5bf0"
+   ],
+   "move_guids": [
+    "fd7707fa-5973-11f0-8bc1-503eaa0f5bf0"
+   ],
+   "guid_rows": [
+    {
+     "guid": "6d94c5cd-1ea3-11f0-8bb7-b42e991a1961",
+     "in_olymp": true,
+     "in_order": false,
+     "order_qty": null,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": ""
+    },
+    {
+     "guid": "fd7707fa-5973-11f0-8bc1-503eaa0f5bf0",
+     "in_olymp": true,
+     "in_order": true,
+     "order_qty": 1548.0,
+     "in_move": true,
+     "move_qty": 172.0,
+     "move_docs": [
+      "АТ00-000720",
+      "ПК00-001789",
+      "ПК00-001890",
+      "ПК00-001914",
+      "ПК00-001969",
+      "ПК00-001991",
+      "ПК00-002043",
+      "ПК00-002073",
+      "ПК00-002134",
+      "ПК00-002147",
+      "ПК00-002174",
+      "ПК00-002185",
+      "ПК00-002272",
+      "ПК00-002320",
+      "ПКЦБ-002327",
+      "ПКЦБ-002350",
+      "ПКЦБ-002363",
+      "ПКЦБ-002383",
+      "ПКЦБ-002405",
+      "ПКЦБ-002422",
+      "ПКЦБ-002430",
+      "ПКЦБ-002449",
+      "ПКЦБ-002458",
+      "ПКЦБ-002471",
+      "ПКЦБ-002478",
+      "ПКЦБ-002489",
+      "ПКЦБ-002494",
+      "ПКЦБ-002495"
+     ],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами AT Drivе 68х14 (105)"
+    }
+   ]
+  },
+  {
+   "code": "СКД-956-260218",
+   "deal_ref_key_erp": "cd2914ac-4dcf-11f1-8bd9-b42e991a1961",
+   "order_found": true,
+   "ref_matches": true,
+   "reliable": true,
+   "how_found": "deal_ref_key_erp",
+   "number_1c": "ПКЦБ-000031",
+   "order_ref": "cd2914ac-4dcf-11f1-8bd9-b42e991a1961",
+   "olymp_guids": [
+    "5245dd9e-596f-11f0-8bc1-503eaa0f5bf0"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 14,
+   "order_guids": [
+    "5245dd9e-596f-11f0-8bc1-503eaa0f5bf0",
+    "ce38011e-b483-11f0-8bd3-b42e991a1961"
+   ],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "5245dd9e-596f-11f0-8bc1-503eaa0f5bf0",
+     "in_olymp": true,
+     "in_order": true,
+     "order_qty": 662.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами AT Drivе 68х14 (111)"
+    },
+    {
+     "guid": "ce38011e-b483-11f0-8bd3-b42e991a1961",
+     "in_olymp": false,
+     "in_order": true,
+     "order_qty": 166.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами AT Drive 68х14"
+    }
+   ]
+  },
+  {
+   "code": "СКД-964-260227",
+   "deal_ref_key_erp": "15d6ac6e-2818-11f1-8bd7-b42e991a1961",
+   "order_found": true,
+   "ref_matches": false,
+   "reliable": false,
+   "how_found": "number:СКД-964-260",
+   "number_1c": "СКД-964-260",
+   "order_ref": "3439e64b-161a-11f1-8bd6-b42e991a1961",
+   "olymp_guids": [
+    "e6420cf3-cfae-11f0-8bd5-b42e991a1961",
+    "eeb1b4c3-cfae-11f0-8bd5-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 2,
+   "order_guids": [
+    "e6420cf3-cfae-11f0-8bd5-b42e991a1961",
+    "eeb1b4c3-cfae-11f0-8bd5-b42e991a1961"
+   ],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "e6420cf3-cfae-11f0-8bd5-b42e991a1961",
+     "in_olymp": true,
+     "in_order": true,
+     "order_qty": 500.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Крышка (согласно 3Д модели)"
+    },
+    {
+     "guid": "eeb1b4c3-cfae-11f0-8bd5-b42e991a1961",
+     "in_olymp": true,
+     "in_order": true,
+     "order_qty": 500.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Корпус (согласно 3Д модели)"
+    }
+   ]
+  },
+  {
+   "code": "СКД-974-260306",
+   "deal_ref_key_erp": "467800ff-1c4b-11f1-8bd6-b42e991a1961",
+   "order_found": true,
+   "ref_matches": true,
+   "reliable": true,
+   "how_found": "deal_ref_key_erp",
+   "number_1c": "СКД-974-260",
+   "order_ref": "467800ff-1c4b-11f1-8bd6-b42e991a1961",
+   "olymp_guids": [
+    "2e1906ce-a338-11f0-8bd3-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [
+    "2e1906ce-a338-11f0-8bd3-b42e991a1961"
+   ],
+   "move_guids": [
+    "2e1906ce-a338-11f0-8bd3-b42e991a1961"
+   ],
+   "guid_rows": [
+    {
+     "guid": "2e1906ce-a338-11f0-8bd3-b42e991a1961",
+     "in_olymp": true,
+     "in_order": true,
+     "order_qty": 1.0,
+     "in_move": true,
+     "move_qty": 1.0,
+     "move_docs": [
+      "ПК00-001145"
+     ],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами ATD 85×13C.SS.HS.PT.O"
+    }
+   ]
+  },
+  {
+   "code": "СКД-975-260310",
+   "deal_ref_key_erp": "ce6bc639-2784-11f1-8bd7-b42e991a1961",
+   "order_found": true,
+   "ref_matches": true,
+   "reliable": true,
+   "how_found": "deal_ref_key_erp",
+   "number_1c": "СКД-975-260",
+   "order_ref": "ce6bc639-2784-11f1-8bd7-b42e991a1961",
+   "olymp_guids": [
+    "9b9e6a16-a2a9-11f0-8bd3-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 2,
+   "order_guids": [
+    "9b9e6a16-a2a9-11f0-8bd3-b42e991a1961"
+   ],
+   "move_guids": [
+    "9b9e6a16-a2a9-11f0-8bd3-b42e991a1961"
+   ],
+   "guid_rows": [
+    {
+     "guid": "9b9e6a16-a2a9-11f0-8bd3-b42e991a1961",
+     "in_olymp": true,
+     "in_order": true,
+     "order_qty": 2.0,
+     "in_move": true,
+     "move_qty": 2.0,
+     "move_docs": [
+      "АТЦБ-000802",
+      "ПКЦБ-002415"
+     ],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами ATD 50×08C.SS.HS.PT.O"
+    }
+   ]
+  },
+  {
+   "code": "СКД-976-260312",
+   "deal_ref_key_erp": "d2b34055-26a8-11f1-8bd7-b42e991a1961",
+   "order_found": true,
+   "ref_matches": true,
+   "reliable": true,
+   "how_found": "deal_ref_key_erp",
+   "number_1c": "СКД-976-260",
+   "order_ref": "d2b34055-26a8-11f1-8bd7-b42e991a1961",
+   "olymp_guids": [
+    "90edf5ca-9f53-11f0-8bd2-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [
+    "90edf5ca-9f53-11f0-8bd2-b42e991a1961"
+   ],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "90edf5ca-9f53-11f0-8bd2-b42e991a1961",
+     "in_olymp": true,
+     "in_order": true,
+     "order_qty": 4.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами ATD 47×08Т.SS.NH.PT.O"
+    }
+   ]
+  },
+  {
+   "code": "СКД-993-260330",
+   "deal_ref_key_erp": "870a382a-2d94-11f1-8bd8-b42e991a1961",
+   "order_found": true,
+   "ref_matches": true,
+   "reliable": true,
+   "how_found": "deal_ref_key_erp",
+   "number_1c": "СКД-993-260",
+   "order_ref": "870a382a-2d94-11f1-8bd8-b42e991a1961",
+   "olymp_guids": [
+    "eda1b8e1-a2ac-11f0-8bd3-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 1,
+   "order_guids": [
+    "eda1b8e1-a2ac-11f0-8bd3-b42e991a1961"
+   ],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "eda1b8e1-a2ac-11f0-8bd3-b42e991a1961",
+     "in_olymp": true,
+     "in_order": true,
+     "order_qty": 31.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами ATD 68x14Т.SS.NH.CS.O (105)"
+    }
+   ]
+  },
+  {
+   "code": "СКД-997-260401",
+   "deal_ref_key_erp": "56aeeb49-3885-11f1-8bd9-b42e991a1961",
+   "order_found": true,
+   "ref_matches": true,
+   "reliable": true,
+   "how_found": "deal_ref_key_erp",
+   "number_1c": "СКД-997-260",
+   "order_ref": "56aeeb49-3885-11f1-8bd9-b42e991a1961",
+   "olymp_guids": [
+    "3e5546d3-a339-11f0-8bd3-b42e991a1961",
+    "459d2c31-48f7-11f0-8bbf-503eaa0f5bf0",
+    "4b948371-a2ae-11f0-8bd3-b42e991a1961"
+   ],
+   "olymp_no_erp": 0,
+   "olymp_line_count": 3,
+   "order_guids": [
+    "3e5546d3-a339-11f0-8bd3-b42e991a1961",
+    "459d2c31-48f7-11f0-8bbf-503eaa0f5bf0",
+    "4b948371-a2ae-11f0-8bd3-b42e991a1961"
+   ],
+   "move_guids": [],
+   "guid_rows": [
+    {
+     "guid": "3e5546d3-a339-11f0-8bd3-b42e991a1961",
+     "in_olymp": true,
+     "in_order": true,
+     "order_qty": 5.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами ATD 85×13C.SS.NH.PT.O"
+    },
+    {
+     "guid": "459d2c31-48f7-11f0-8bbf-503eaa0f5bf0",
+     "in_olymp": true,
+     "in_order": true,
+     "order_qty": 9.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами AT Drivе 160х16Т Циклон"
+    },
+    {
+     "guid": "4b948371-a2ae-11f0-8bd3-b42e991a1961",
+     "in_olymp": true,
+     "in_order": true,
+     "order_qty": 5.0,
+     "in_move": false,
+     "move_qty": null,
+     "move_docs": [],
+     "name": "Синхронный бесколлекторный электродвигатель с постоянными магнитами ATD 70×10C.SS.NH.PT.O"
+    }
+   ]
+  }
+ ],
+ "deal_issues": {
+  "ГРП-1-108-250905": [
+   [
+    "ORDER_NOT_FOUND_REF404",
+    "",
+    "deal_ref_key_erp есть, но заказа в 1С нет"
+   ]
+  ],
+  "ГРП-1-120-260115": [
+   [
+    "ORDER_NOT_SHIPPED",
+    "02c0e17d-a2ab-11f0-8bd3-b42e991a1961",
+    "в заказе 7.0, на склад не пришло"
+   ]
+  ],
+  "ГРП-1-121-260115": [
+   [
+    "ORDER_NOT_SHIPPED",
+    "7ee5466b-a340-11f0-8bd3-b42e991a1961",
+    "в заказе 6.0, на склад не пришло"
+   ]
+  ],
+  "ГРП-1-125-260312": [],
+  "ГРП-1-130-260615": [
+   [
+    "ORDER_NOT_FOUND_REF404",
+    "",
+    "deal_ref_key_erp есть, но заказа в 1С нет"
+   ]
+  ],
+  "ГРП-1-69-240620": [
+   [
+    "ORDER_NOT_FOUND_REF404",
+    "",
+    "deal_ref_key_erp есть, но заказа в 1С нет"
+   ],
+   [
+    "NO_ERP_IN_CSV",
+    "",
+    "1 строк Olymp без nomenclature_ref_key_erp"
+   ]
+  ],
+  "ГРП-1-74-240725": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ],
+   [
+    "NO_ERP_IN_CSV",
+    "",
+    "1 строк Olymp без nomenclature_ref_key_erp"
+   ]
+  ],
+  "ГРП-1-93-250619": [
+   [
+    "ORDER_NOT_FOUND_REF404",
+    "",
+    "deal_ref_key_erp есть, но заказа в 1С нет"
+   ]
+  ],
+  "ГРП-1-96-250805": [
+   [
+    "ORDER_NOT_FOUND_REF404",
+    "",
+    "deal_ref_key_erp есть, но заказа в 1С нет"
+   ]
+  ],
+  "ГРП-1-97-250805": [
+   [
+    "ORDER_NOT_FOUND_REF404",
+    "",
+    "deal_ref_key_erp есть, но заказа в 1С нет"
+   ]
+  ],
+  "ГРП-1-98-250805": [
+   [
+    "ORDER_NOT_FOUND_REF404",
+    "",
+    "deal_ref_key_erp есть, но заказа в 1С нет"
+   ]
+  ],
+  "ОПР-3-17-241211": [
+   [
+    "ORDER_FOUND_NOT_BY_REF",
+    "",
+    "заказ ОПР-3-73-26 найден как prefix:ОПР-3-, ref не совпал с Olymp"
+   ],
+   [
+    "OLYMP_NOT_IN_ORDER",
+    "402b95da-3bba-11f0-8bbb-503eaa0f5bf0",
+    "GUID в Olymp, нет в заказе"
+   ],
+   [
+    "ORDER_NOT_IN_OLYMP",
+    "bfa47aad-d26e-11f0-8bd5-b42e991a1961",
+    "GUID в заказе, нет в Olymp"
+   ],
+   [
+    "ORDER_NOT_SHIPPED",
+    "bfa47aad-d26e-11f0-8bd5-b42e991a1961",
+    "в заказе 1.0, на склад не пришло"
+   ]
+  ],
+  "ОПР-3-30-250618": [
+   [
+    "ORDER_FOUND_NOT_BY_REF",
+    "",
+    "заказ ОПР-3-73-26 найден как prefix:ОПР-3-, ref не совпал с Olymp"
+   ],
+   [
+    "OLYMP_NOT_IN_ORDER",
+    "402b95da-3bba-11f0-8bbb-503eaa0f5bf0",
+    "GUID в Olymp, нет в заказе"
+   ],
+   [
+    "ORDER_NOT_IN_OLYMP",
+    "bfa47aad-d26e-11f0-8bd5-b42e991a1961",
+    "GUID в заказе, нет в Olymp"
+   ],
+   [
+    "ORDER_NOT_SHIPPED",
+    "bfa47aad-d26e-11f0-8bd5-b42e991a1961",
+    "в заказе 1.0, на склад не пришло"
+   ]
+  ],
+  "ОПР-3-31-250623": [
+   [
+    "ORDER_FOUND_NOT_BY_REF",
+    "",
+    "заказ ОПР-3-73-26 найден как prefix:ОПР-3-, ref не совпал с Olymp"
+   ],
+   [
+    "OLYMP_NOT_IN_ORDER",
+    "402b95da-3bba-11f0-8bbb-503eaa0f5bf0",
+    "GUID в Olymp, нет в заказе"
+   ],
+   [
+    "ORDER_NOT_IN_OLYMP",
+    "bfa47aad-d26e-11f0-8bd5-b42e991a1961",
+    "GUID в заказе, нет в Olymp"
+   ],
+   [
+    "ORDER_NOT_SHIPPED",
+    "bfa47aad-d26e-11f0-8bd5-b42e991a1961",
+    "в заказе 1.0, на склад не пришло"
+   ]
+  ],
+  "ОПР-3-66-260316": [
+   [
+    "ORDER_NOT_SHIPPED",
+    "402b95da-3bba-11f0-8bbb-503eaa0f5bf0",
+    "в заказе 1.0, на склад не пришло"
+   ]
+  ],
+  "ОПР-3-67-260316": [
+   [
+    "OLYMP_NOT_IN_ORDER",
+    "402b95da-3bba-11f0-8bbb-503eaa0f5bf0",
+    "GUID в Olymp, нет в заказе"
+   ],
+   [
+    "ORDER_NOT_IN_OLYMP",
+    "bfa47aad-d26e-11f0-8bd5-b42e991a1961",
+    "GUID в заказе, нет в Olymp"
+   ],
+   [
+    "ORDER_NOT_SHIPPED",
+    "bfa47aad-d26e-11f0-8bd5-b42e991a1961",
+    "в заказе 1.0, на склад не пришло"
+   ]
+  ],
+  "ОРП-122-240321": [
+   [
+    "ORDER_NOT_FOUND_REF404",
+    "",
+    "deal_ref_key_erp есть, но заказа в 1С нет"
+   ]
+  ],
+  "ОРП-125-240422": [
+   [
+    "ORDER_NOT_FOUND_REF404",
+    "",
+    "deal_ref_key_erp есть, но заказа в 1С нет"
+   ],
+   [
+    "NO_ERP_IN_CSV",
+    "",
+    "1 строк Olymp без nomenclature_ref_key_erp"
+   ]
+  ],
+  "ОРП-126-240503": [
+   [
+    "ORDER_NOT_FOUND_REF404",
+    "",
+    "deal_ref_key_erp есть, но заказа в 1С нет"
+   ],
+   [
+    "NO_ERP_IN_CSV",
+    "",
+    "1 строк Olymp без nomenclature_ref_key_erp"
+   ]
+  ],
+  "СКД-1007-260407": [
+   [
+    "ORDER_NOT_SHIPPED",
+    "9b9e6a16-a2a9-11f0-8bd3-b42e991a1961",
+    "в заказе 1.0, на склад не пришло"
+   ]
+  ],
+  "СКД-1016-260420": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ]
+  ],
+  "СКД-1029-260506": [
+   [
+    "ORDER_NOT_SHIPPED",
+    "bfb734cd-13a8-11f1-8bd6-b42e991a1961",
+    "в заказе 1.0, на склад не пришло"
+   ]
+  ],
+  "СКД-1064-260527": [
+   [
+    "ORDER_NOT_SHIPPED",
+    "eda1b8e1-a2ac-11f0-8bd3-b42e991a1961",
+    "в заказе 14.0, на склад не пришло"
+   ]
+  ],
+  "СКД-1073-260602": [
+   [
+    "ORDER_NOT_FOUND_REF404",
+    "",
+    "deal_ref_key_erp есть, но заказа в 1С нет"
+   ]
+  ],
+  "СКД-183-231026": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ]
+  ],
+  "СКД-190-231110": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ],
+   [
+    "NO_ERP_IN_CSV",
+    "",
+    "2 строк Olymp без nomenclature_ref_key_erp"
+   ]
+  ],
+  "СКД-192-231115": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ]
+  ],
+  "СКД-202-231213": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ],
+   [
+    "NO_ERP_IN_CSV",
+    "",
+    "7 строк Olymp без nomenclature_ref_key_erp"
+   ]
+  ],
+  "СКД-204-231214": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ]
+  ],
+  "СКД-212-240109": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ],
+   [
+    "NO_ERP_IN_CSV",
+    "",
+    "1 строк Olymp без nomenclature_ref_key_erp"
+   ]
+  ],
+  "СКД-216-240112": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ],
+   [
+    "NO_ERP_IN_CSV",
+    "",
+    "3 строк Olymp без nomenclature_ref_key_erp"
+   ]
+  ],
+  "СКД-217-240112": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ]
+  ],
+  "СКД-227-240208": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ],
+   [
+    "NO_ERP_IN_CSV",
+    "",
+    "8 строк Olymp без nomenclature_ref_key_erp"
+   ]
+  ],
+  "СКД-236-240215": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ],
+   [
+    "NO_ERP_IN_CSV",
+    "",
+    "8 строк Olymp без nomenclature_ref_key_erp"
+   ]
+  ],
+  "СКД-240-240226": [
+   [
+    "ORDER_NOT_FOUND_REF404",
+    "",
+    "deal_ref_key_erp есть, но заказа в 1С нет"
+   ]
+  ],
+  "СКД-250-240304": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ],
+   [
+    "NO_ERP_IN_CSV",
+    "",
+    "5 строк Olymp без nomenclature_ref_key_erp"
+   ]
+  ],
+  "СКД-271-240327": [
+   [
+    "ORDER_NOT_FOUND_REF404",
+    "",
+    "deal_ref_key_erp есть, но заказа в 1С нет"
+   ],
+   [
+    "NO_ERP_IN_CSV",
+    "",
+    "1 строк Olymp без nomenclature_ref_key_erp"
+   ]
+  ],
+  "СКД-272-240327": [
+   [
+    "ORDER_NOT_FOUND_REF404",
+    "",
+    "deal_ref_key_erp есть, но заказа в 1С нет"
+   ],
+   [
+    "NO_ERP_IN_CSV",
+    "",
+    "1 строк Olymp без nomenclature_ref_key_erp"
+   ]
+  ],
+  "СКД-290-240424": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ],
+   [
+    "NO_ERP_IN_CSV",
+    "",
+    "13 строк Olymp без nomenclature_ref_key_erp"
+   ]
+  ],
+  "СКД-295-240426": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ]
+  ],
+  "СКД-296-240426": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ],
+   [
+    "NO_ERP_IN_CSV",
+    "",
+    "2 строк Olymp без nomenclature_ref_key_erp"
+   ]
+  ],
+  "СКД-304-240517": [
+   [
+    "ORDER_NOT_FOUND_REF404",
+    "",
+    "deal_ref_key_erp есть, но заказа в 1С нет"
+   ],
+   [
+    "NO_ERP_IN_CSV",
+    "",
+    "1 строк Olymp без nomenclature_ref_key_erp"
+   ]
+  ],
+  "СКД-334-240626": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ],
+   [
+    "NO_ERP_IN_CSV",
+    "",
+    "11 строк Olymp без nomenclature_ref_key_erp"
+   ]
+  ],
+  "СКД-335-240626": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ],
+   [
+    "NO_ERP_IN_CSV",
+    "",
+    "9 строк Olymp без nomenclature_ref_key_erp"
+   ]
+  ],
+  "СКД-340-240627": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ]
+  ],
+  "СКД-350-240704": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ]
+  ],
+  "СКД-358-240711": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ],
+   [
+    "NO_ERP_IN_CSV",
+    "",
+    "3 строк Olymp без nomenclature_ref_key_erp"
+   ]
+  ],
+  "СКД-359-240711": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ]
+  ],
+  "СКД-362-240718": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ],
+   [
+    "NO_ERP_IN_CSV",
+    "",
+    "1 строк Olymp без nomenclature_ref_key_erp"
+   ]
+  ],
+  "СКД-381-240813": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ]
+  ],
+  "СКД-386-240821": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ],
+   [
+    "NO_ERP_IN_CSV",
+    "",
+    "8 строк Olymp без nomenclature_ref_key_erp"
+   ]
+  ],
+  "СКД-392-240824": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ],
+   [
+    "NO_ERP_IN_CSV",
+    "",
+    "7 строк Olymp без nomenclature_ref_key_erp"
+   ]
+  ],
+  "СКД-398-240830": [
+   [
+    "ORDER_NOT_FOUND_REF404",
+    "",
+    "deal_ref_key_erp есть, но заказа в 1С нет"
+   ]
+  ],
+  "СКД-424-241010": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ]
+  ],
+  "СКД-439-241028": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ]
+  ],
+  "СКД-476-241204": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ]
+  ],
+  "СКД-481-241212": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ],
+   [
+    "NO_ERP_IN_CSV",
+    "",
+    "7 строк Olymp без nomenclature_ref_key_erp"
+   ]
+  ],
+  "СКД-509-250109": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ]
+  ],
+  "СКД-514-250114": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ]
+  ],
+  "СКД-530-250128": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ]
+  ],
+  "СКД-540-250206": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ]
+  ],
+  "СКД-543-250210": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ],
+   [
+    "NO_ERP_IN_CSV",
+    "",
+    "2 строк Olymp без nomenclature_ref_key_erp"
+   ]
+  ],
+  "СКД-568-250313": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ],
+   [
+    "NO_ERP_IN_CSV",
+    "",
+    "1 строк Olymp без nomenclature_ref_key_erp"
+   ]
+  ],
+  "СКД-572-250318": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ]
+  ],
+  "СКД-601-250415": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ]
+  ],
+  "СКД-603-250415": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ]
+  ],
+  "СКД-694-250707": [
+   [
+    "ORDER_FOUND_NOT_BY_REF",
+    "",
+    "заказ СКД-694-250 найден как number:СКД-694-250, ref не совпал с Olymp"
+   ],
+   [
+    "QTY_MOVE_LT_ORDER",
+    "29a2f35e-236a-11f0-8bb8-b42e991a1961",
+    "склад 27.0 < заказ 42.0 (частично)"
+   ],
+   [
+    "ORDER_NOT_IN_OLYMP",
+    "580462e6-236d-11f0-8bb8-b42e991a1961",
+    "GUID в заказе, нет в Olymp"
+   ],
+   [
+    "MOVE_NOT_IN_OLYMP",
+    "580462e6-236d-11f0-8bb8-b42e991a1961",
+    "на склад пришло (qty 6.0), нет в Olymp"
+   ],
+   [
+    "QTY_MOVE_LT_ORDER",
+    "580462e6-236d-11f0-8bb8-b42e991a1961",
+    "склад 6.0 < заказ 64.0 (частично)"
+   ],
+   [
+    "ORDER_NOT_IN_OLYMP",
+    "a36d0b4d-2335-11f0-8bb8-b42e991a1961",
+    "GUID в заказе, нет в Olymp"
+   ],
+   [
+    "ORDER_NOT_SHIPPED",
+    "a36d0b4d-2335-11f0-8bb8-b42e991a1961",
+    "в заказе 21.0, на склад не пришло"
+   ]
+  ],
+  "СКД-696-250707": [
+   [
+    "ORDER_NOT_FOUND_REF404",
+    "",
+    "deal_ref_key_erp есть, но заказа в 1С нет"
+   ]
+  ],
+  "СКД-697-250707": [
+   [
+    "ORDER_NOT_FOUND_REF404",
+    "",
+    "deal_ref_key_erp есть, но заказа в 1С нет"
+   ]
+  ],
+  "СКД-709-250717": [
+   [
+    "ORDER_NOT_FOUND_REF404",
+    "",
+    "deal_ref_key_erp есть, но заказа в 1С нет"
+   ]
+  ],
+  "СКД-711-250721": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ]
+  ],
+  "СКД-719-250730": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ]
+  ],
+  "СКД-775-250908": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ]
+  ],
+  "СКД-776-250908": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ]
+  ],
+  "СКД-789-250917": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ]
+  ],
+  "СКД-792-250919": [
+   [
+    "ORDER_NOT_FOUND_REF404",
+    "",
+    "deal_ref_key_erp есть, но заказа в 1С нет"
+   ]
+  ],
+  "СКД-795-250924": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ]
+  ],
+  "СКД-799-250926": [
+   [
+    "ORDER_NOT_SHIPPED",
+    "3e5546d3-a339-11f0-8bd3-b42e991a1961",
+    "в заказе 110.0, на склад не пришло"
+   ],
+   [
+    "ORDER_NOT_SHIPPED",
+    "4b948371-a2ae-11f0-8bd3-b42e991a1961",
+    "в заказе 303.0, на склад не пришло"
+   ],
+   [
+    "ORDER_NOT_SHIPPED",
+    "f1e05619-a33f-11f0-8bd3-b42e991a1961",
+    "в заказе 202.0, на склад не пришло"
+   ]
+  ],
+  "СКД-804-251001": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ]
+  ],
+  "СКД-815-251013": [
+   [
+    "ORDER_FOUND_NOT_BY_REF",
+    "",
+    "заказ СКД-815-251 найден как number:СКД-815-251, ref не совпал с Olymp"
+   ],
+   [
+    "QTY_MOVE_LT_ORDER",
+    "459d2c31-48f7-11f0-8bbf-503eaa0f5bf0",
+    "склад 24.0 < заказ 30.0 (частично)"
+   ],
+   [
+    "MOVE_NOT_IN_ORDER",
+    "5ae9da62-235a-11f0-8bb8-b42e991a1961",
+    "на склад пришло (qty 6.0), нет в заказе"
+   ],
+   [
+    "MOVE_NOT_IN_OLYMP",
+    "5ae9da62-235a-11f0-8bb8-b42e991a1961",
+    "на склад пришло (qty 6.0), нет в Olymp"
+   ],
+   [
+    "MOVE_NOT_IN_ORDER",
+    "6d94c5cd-1ea3-11f0-8bb7-b42e991a1961",
+    "на склад пришло (qty 1.0), нет в заказе"
+   ],
+   [
+    "MOVE_NOT_IN_OLYMP",
+    "6d94c5cd-1ea3-11f0-8bb7-b42e991a1961",
+    "на склад пришло (qty 1.0), нет в Olymp"
+   ],
+   [
+    "ORDER_NOT_IN_OLYMP",
+    "ce38011e-b483-11f0-8bd3-b42e991a1961",
+    "GUID в заказе, нет в Olymp"
+   ],
+   [
+    "MOVE_NOT_IN_OLYMP",
+    "ce38011e-b483-11f0-8bd3-b42e991a1961",
+    "на склад пришло (qty 26.0), нет в Olymp"
+   ],
+   [
+    "QTY_MOVE_LT_ORDER",
+    "ce38011e-b483-11f0-8bd3-b42e991a1961",
+    "склад 26.0 < заказ 30.0 (частично)"
+   ],
+   [
+    "MOVE_NOT_IN_ORDER",
+    "d888ef91-a2ac-11f0-8bd3-b42e991a1961",
+    "на склад пришло (qty 1.0), нет в заказе"
+   ],
+   [
+    "MOVE_NOT_IN_OLYMP",
+    "d888ef91-a2ac-11f0-8bd3-b42e991a1961",
+    "на склад пришло (qty 1.0), нет в Olymp"
+   ]
+  ],
+  "СКД-817-251015": [
+   [
+    "ORDER_FOUND_NOT_BY_REF",
+    "",
+    "заказ СКД-817-251 найден как number:СКД-817-251, ref не совпал с Olymp"
+   ],
+   [
+    "OLYMP_NOT_IN_ORDER",
+    "29a2f35e-236a-11f0-8bb8-b42e991a1961",
+    "GUID в Olymp, нет в заказе"
+   ],
+   [
+    "ORDER_NOT_IN_OLYMP",
+    "61bd4ce4-a340-11f0-8bd3-b42e991a1961",
+    "GUID в заказе, нет в Olymp"
+   ],
+   [
+    "ORDER_NOT_SHIPPED",
+    "61bd4ce4-a340-11f0-8bd3-b42e991a1961",
+    "в заказе 20.0, на склад не пришло"
+   ]
+  ],
+  "СКД-818-251015": [
+   [
+    "MOVE_NOT_IN_ORDER",
+    "29a2f35e-236a-11f0-8bb8-b42e991a1961",
+    "на склад пришло (qty 10.0), нет в заказе"
+   ],
+   [
+    "MOVE_NOT_IN_OLYMP",
+    "29a2f35e-236a-11f0-8bb8-b42e991a1961",
+    "на склад пришло (qty 10.0), нет в Olymp"
+   ],
+   [
+    "MOVE_NOT_IN_ORDER",
+    "4600a433-a340-11f0-8bd3-b42e991a1961",
+    "на склад пришло (qty 10.0), нет в заказе"
+   ],
+   [
+    "MOVE_NOT_IN_OLYMP",
+    "4600a433-a340-11f0-8bd3-b42e991a1961",
+    "на склад пришло (qty 10.0), нет в Olymp"
+   ],
+   [
+    "ORDER_NOT_SHIPPED",
+    "61bd4ce4-a340-11f0-8bd3-b42e991a1961",
+    "в заказе 20.0, на склад не пришло"
+   ]
+  ],
+  "СКД-819-251015": [
+   [
+    "ORDER_FOUND_NOT_BY_REF",
+    "",
+    "заказ СКД-819-251 найден как number:СКД-819-251, ref не совпал с Olymp"
+   ]
+  ],
+  "СКД-820-251015": [
+   [
+    "ORDER_FOUND_NOT_BY_REF",
+    "",
+    "заказ СКД-820-251 найден как number:СКД-820-251, ref не совпал с Olymp"
+   ],
+   [
+    "OLYMP_NOT_IN_ORDER",
+    "4600a433-a340-11f0-8bd3-b42e991a1961",
+    "GUID в Olymp, нет в заказе"
+   ],
+   [
+    "ORDER_NOT_IN_OLYMP",
+    "61bd4ce4-a340-11f0-8bd3-b42e991a1961",
+    "GUID в заказе, нет в Olymp"
+   ],
+   [
+    "MOVE_NOT_IN_OLYMP",
+    "61bd4ce4-a340-11f0-8bd3-b42e991a1961",
+    "на склад пришло (qty 20.0), нет в Olymp"
+   ]
+  ],
+  "СКД-821-251015": [
+   [
+    "ORDER_NOT_IN_OLYMP",
+    "29a2f35e-236a-11f0-8bb8-b42e991a1961",
+    "GUID в заказе, нет в Olymp"
+   ],
+   [
+    "ORDER_NOT_SHIPPED",
+    "29a2f35e-236a-11f0-8bb8-b42e991a1961",
+    "в заказе 20.0, на склад не пришло"
+   ],
+   [
+    "OLYMP_NOT_IN_ORDER",
+    "4600a433-a340-11f0-8bd3-b42e991a1961",
+    "GUID в Olymp, нет в заказе"
+   ]
+  ],
+  "СКД-822-251015": [
+   [
+    "ORDER_NOT_IN_OLYMP",
+    "29a2f35e-236a-11f0-8bb8-b42e991a1961",
+    "GUID в заказе, нет в Olymp"
+   ],
+   [
+    "ORDER_NOT_SHIPPED",
+    "29a2f35e-236a-11f0-8bb8-b42e991a1961",
+    "в заказе 20.0, на склад не пришло"
+   ],
+   [
+    "OLYMP_NOT_IN_ORDER",
+    "61bd4ce4-a340-11f0-8bd3-b42e991a1961",
+    "GUID в Olymp, нет в заказе"
+   ]
+  ],
+  "СКД-823-251015": [
+   [
+    "ORDER_NOT_SHIPPED",
+    "4600a433-a340-11f0-8bd3-b42e991a1961",
+    "в заказе 7.0, на склад не пришло"
+   ]
+  ],
+  "СКД-825-251015": [
+   [
+    "ORDER_FOUND_NOT_BY_REF",
+    "",
+    "заказ СКД-825-251 найден как number:СКД-825-251, ref не совпал с Olymp"
+   ],
+   [
+    "ORDER_NOT_IN_OLYMP",
+    "9d7bd517-a339-11f0-8bd3-b42e991a1961",
+    "GUID в заказе, нет в Olymp"
+   ],
+   [
+    "ORDER_NOT_SHIPPED",
+    "9d7bd517-a339-11f0-8bd3-b42e991a1961",
+    "в заказе 20.0, на склад не пришло"
+   ],
+   [
+    "OLYMP_NOT_IN_ORDER",
+    "b2f8063e-a339-11f0-8bd3-b42e991a1961",
+    "GUID в Olymp, нет в заказе"
+   ]
+  ],
+  "СКД-826-251015": [
+   [
+    "ORDER_FOUND_NOT_BY_REF",
+    "",
+    "заказ СКД-826-251 найден как number:СКД-826-251, ref не совпал с Olymp"
+   ],
+   [
+    "MOVE_NOT_IN_ORDER",
+    "9d7bd517-a339-11f0-8bd3-b42e991a1961",
+    "на склад пришло (qty 28.0), нет в заказе"
+   ],
+   [
+    "MOVE_NOT_IN_OLYMP",
+    "9d7bd517-a339-11f0-8bd3-b42e991a1961",
+    "на склад пришло (qty 28.0), нет в Olymp"
+   ],
+   [
+    "ORDER_NOT_SHIPPED",
+    "b2f8063e-a339-11f0-8bd3-b42e991a1961",
+    "в заказе 20.0, на склад не пришло"
+   ]
+  ],
+  "СКД-827-251015": [
+   [
+    "ORDER_NOT_SHIPPED",
+    "b2f8063e-a339-11f0-8bd3-b42e991a1961",
+    "в заказе 19.0, на склад не пришло"
+   ]
+  ],
+  "СКД-828-251015": [
+   [
+    "ORDER_NOT_IN_OLYMP",
+    "06d28302-1003-11ee-8b5b-b42e991a1961",
+    "GUID в заказе, нет в Olymp"
+   ],
+   [
+    "ORDER_NOT_SHIPPED",
+    "06d28302-1003-11ee-8b5b-b42e991a1961",
+    "в заказе 20.0, на склад не пришло"
+   ],
+   [
+    "OLYMP_NOT_IN_ORDER",
+    "b2f8063e-a339-11f0-8bd3-b42e991a1961",
+    "GUID в Olymp, нет в заказе"
+   ]
+  ],
+  "СКД-829-251015": [
+   [
+    "ORDER_NOT_IN_OLYMP",
+    "06d28302-1003-11ee-8b5b-b42e991a1961",
+    "GUID в заказе, нет в Olymp"
+   ],
+   [
+    "ORDER_NOT_SHIPPED",
+    "06d28302-1003-11ee-8b5b-b42e991a1961",
+    "в заказе 20.0, на склад не пришло"
+   ],
+   [
+    "OLYMP_NOT_IN_ORDER",
+    "b2f8063e-a339-11f0-8bd3-b42e991a1961",
+    "GUID в Olymp, нет в заказе"
+   ]
+  ],
+  "СКД-830-251015": [
+   [
+    "ORDER_NOT_IN_OLYMP",
+    "06d28302-1003-11ee-8b5b-b42e991a1961",
+    "GUID в заказе, нет в Olymp"
+   ],
+   [
+    "ORDER_NOT_SHIPPED",
+    "06d28302-1003-11ee-8b5b-b42e991a1961",
+    "в заказе 10.0, на склад не пришло"
+   ],
+   [
+    "OLYMP_NOT_IN_ORDER",
+    "b2f8063e-a339-11f0-8bd3-b42e991a1961",
+    "GUID в Olymp, нет в заказе"
+   ]
+  ],
+  "СКД-838-251021": [
+   [
+    "ORDER_FOUND_NOT_BY_REF",
+    "",
+    "заказ СКД-838-251 найден как number:СКД-838-251, ref не совпал с Olymp"
+   ],
+   [
+    "OLYMP_NOT_IN_ORDER",
+    "4600a433-a340-11f0-8bd3-b42e991a1961",
+    "GUID в Olymp, нет в заказе"
+   ],
+   [
+    "MOVE_NOT_IN_ORDER",
+    "4600a433-a340-11f0-8bd3-b42e991a1961",
+    "на склад пришло (qty 2.0), нет в заказе"
+   ],
+   [
+    "ORDER_NOT_IN_OLYMP",
+    "61bd4ce4-a340-11f0-8bd3-b42e991a1961",
+    "GUID в заказе, нет в Olymp"
+   ],
+   [
+    "MOVE_NOT_IN_OLYMP",
+    "61bd4ce4-a340-11f0-8bd3-b42e991a1961",
+    "на склад пришло (qty 2.0), нет в Olymp"
+   ]
+  ],
+  "СКД-841-251023": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ]
+  ],
+  "СКД-853-251106": [
+   [
+    "ORDER_FOUND_NOT_BY_REF",
+    "",
+    "заказ СКД-853-251 найден как number:СКД-853-251, ref не совпал с Olymp"
+   ]
+  ],
+  "СКД-858-251112": [
+   [
+    "ORDER_FOUND_NOT_BY_REF",
+    "",
+    "заказ СКД-858-251 найден как number:СКД-858-251, ref не совпал с Olymp"
+   ],
+   [
+    "ORDER_NOT_IN_OLYMP",
+    "9b9e6a16-a2a9-11f0-8bd3-b42e991a1961",
+    "GUID в заказе, нет в Olymp"
+   ],
+   [
+    "MOVE_NOT_IN_OLYMP",
+    "9b9e6a16-a2a9-11f0-8bd3-b42e991a1961",
+    "на склад пришло (qty 2.0), нет в Olymp"
+   ],
+   [
+    "OLYMP_NOT_IN_ORDER",
+    "c79e5a84-2042-11f0-8bb7-b42e991a1961",
+    "GUID в Olymp, нет в заказе"
+   ]
+  ],
+  "СКД-859-251112": [
+   [
+    "ORDER_FOUND_NOT_BY_REF",
+    "",
+    "заказ СКД-859-251 найден как number:СКД-859-251, ref не совпал с Olymp"
+   ],
+   [
+    "ORDER_NOT_IN_OLYMP",
+    "9b9e6a16-a2a9-11f0-8bd3-b42e991a1961",
+    "GUID в заказе, нет в Olymp"
+   ],
+   [
+    "MOVE_NOT_IN_OLYMP",
+    "9b9e6a16-a2a9-11f0-8bd3-b42e991a1961",
+    "на склад пришло (qty 1.0), нет в Olymp"
+   ],
+   [
+    "OLYMP_NOT_IN_ORDER",
+    "c79e5a84-2042-11f0-8bb7-b42e991a1961",
+    "GUID в Olymp, нет в заказе"
+   ]
+  ],
+  "СКД-860-251112": [
+   [
+    "ORDER_NOT_SHIPPED",
+    "9b9e6a16-a2a9-11f0-8bd3-b42e991a1961",
+    "в заказе 1.0, на склад не пришло"
+   ]
+  ],
+  "СКД-861-251113": [
+   [
+    "ORDER_FOUND_NOT_BY_REF",
+    "",
+    "заказ СКД-861-251 найден как number:СКД-861-251, ref не совпал с Olymp"
+   ]
+  ],
+  "СКД-873-251128": [
+   [
+    "ORDER_NOT_SHIPPED",
+    "167eba47-a349-11f0-8bd3-b42e991a1961",
+    "в заказе 4.0, на склад не пришло"
+   ]
+  ],
+  "СКД-884-251209": [
+   [
+    "ORDER_NOT_FOUND_REF404",
+    "",
+    "deal_ref_key_erp есть, но заказа в 1С нет"
+   ]
+  ],
+  "СКД-885-251210": [
+   [
+    "ORDER_FOUND_NOT_BY_REF",
+    "",
+    "заказ СКД-885-251 найден как number:СКД-885-251, ref не совпал с Olymp"
+   ]
+  ],
+  "СКД-889-251212": [
+   [
+    "ORDER_NOT_SHIPPED",
+    "f9cfb949-9f46-11f0-8bd2-b42e991a1961",
+    "в заказе 7.0, на склад не пришло"
+   ]
+  ],
+  "СКД-910-260115": [
+   [
+    "ORDER_FOUND_NOT_BY_REF",
+    "",
+    "заказ СКД-910-260 найден как number:СКД-910-260, ref не совпал с Olymp"
+   ]
+  ],
+  "СКД-912-260116": [
+   [
+    "ORDER_NOT_IN_OLYMP",
+    "176fbac7-ab3e-11f0-8bd3-b42e991a1961",
+    "GUID в заказе, нет в Olymp"
+   ],
+   [
+    "ORDER_NOT_SHIPPED",
+    "176fbac7-ab3e-11f0-8bd3-b42e991a1961",
+    "в заказе 26.0, на склад не пришло"
+   ],
+   [
+    "OLYMP_NOT_IN_ORDER",
+    "fd7707fa-5973-11f0-8bc1-503eaa0f5bf0",
+    "GUID в Olymp, нет в заказе"
+   ]
+  ],
+  "СКД-913-260116": [
+   [
+    "ORDER_NOT_SHIPPED",
+    "2be0b9e1-a2ab-11f0-8bd3-b42e991a1961",
+    "в заказе 21.0, на склад не пришло"
+   ]
+  ],
+  "СКД-914-260119": [
+   [
+    "ORDER_NOT_SHIPPED",
+    "02c0e17d-a2ab-11f0-8bd3-b42e991a1961",
+    "в заказе 2.0, на склад не пришло"
+   ],
+   [
+    "ORDER_NOT_SHIPPED",
+    "1ee461b0-a2ae-11f0-8bd3-b42e991a1961",
+    "в заказе 1.0, на склад не пришло"
+   ],
+   [
+    "ORDER_NOT_SHIPPED",
+    "2e1906ce-a338-11f0-8bd3-b42e991a1961",
+    "в заказе 2.0, на склад не пришло"
+   ]
+  ],
+  "СКД-915-260120": [
+   [
+    "ORDER_NOT_SHIPPED",
+    "2be0b9e1-a2ab-11f0-8bd3-b42e991a1961",
+    "в заказе 10.0, на склад не пришло"
+   ],
+   [
+    "ORDER_NOT_SHIPPED",
+    "4b948371-a2ae-11f0-8bd3-b42e991a1961",
+    "в заказе 11.0, на склад не пришло"
+   ]
+  ],
+  "СКД-917-260121": [
+   [
+    "ORDER_NOT_SHIPPED",
+    "33ecff06-a2aa-11f0-8bd3-b42e991a1961",
+    "в заказе 5.0, на склад не пришло"
+   ]
+  ],
+  "СКД-921-260123": [
+   [
+    "ORDER_NOT_SHIPPED",
+    "ab4e0f32-a341-11f0-8bd3-b42e991a1961",
+    "в заказе 19.0, на склад не пришло"
+   ]
+  ],
+  "СКД-922-260123": [
+   [
+    "ORDER_NOT_SHIPPED",
+    "459d2c31-48f7-11f0-8bbf-503eaa0f5bf0",
+    "в заказе 1.0, на склад не пришло"
+   ]
+  ],
+  "СКД-930-260202": [
+   [
+    "ORDER_NOT_FOUND_NOREF",
+    "",
+    "нет deal_ref_key_erp и заказ не найден"
+   ]
+  ],
+  "СКД-936-260206": [
+   [
+    "ORDER_NOT_SHIPPED",
+    "f1e05619-a33f-11f0-8bd3-b42e991a1961",
+    "в заказе 2.0, на склад не пришло"
+   ]
+  ],
+  "СКД-937-260206": [
+   [
+    "ORDER_NOT_SHIPPED",
+    "459d2c31-48f7-11f0-8bbf-503eaa0f5bf0",
+    "в заказе 4.0, на склад не пришло"
+   ]
+  ],
+  "СКД-938-260209": [
+   [
+    "ORDER_NOT_SHIPPED",
+    "eda1b8e1-a2ac-11f0-8bd3-b42e991a1961",
+    "в заказе 10.0, на склад не пришло"
+   ]
+  ],
+  "СКД-944-260210": [
+   [
+    "ORDER_NOT_IN_OLYMP",
+    "7896b4a6-ce8b-11f0-8bd5-b42e991a1961",
+    "GUID в заказе, нет в Olymp"
+   ],
+   [
+    "ORDER_NOT_SHIPPED",
+    "7896b4a6-ce8b-11f0-8bd5-b42e991a1961",
+    "в заказе 12.0, на склад не пришло"
+   ],
+   [
+    "OLYMP_NOT_IN_ORDER",
+    "ed7c3f6b-005e-11f1-8bd6-b42e991a1961",
+    "GUID в Olymp, нет в заказе"
+   ]
+  ],
+  "СКД-955-260218": [
+   [
+    "OLYMP_NOT_IN_ORDER",
+    "6d94c5cd-1ea3-11f0-8bb7-b42e991a1961",
+    "GUID в Olymp, нет в заказе"
+   ],
+   [
+    "QTY_MOVE_LT_ORDER",
+    "fd7707fa-5973-11f0-8bc1-503eaa0f5bf0",
+    "склад 172.0 < заказ 1548.0 (частично)"
+   ]
+  ],
+  "СКД-956-260218": [
+   [
+    "ORDER_NOT_SHIPPED",
+    "5245dd9e-596f-11f0-8bc1-503eaa0f5bf0",
+    "в заказе 662.0, на склад не пришло"
+   ],
+   [
+    "ORDER_NOT_IN_OLYMP",
+    "ce38011e-b483-11f0-8bd3-b42e991a1961",
+    "GUID в заказе, нет в Olymp"
+   ],
+   [
+    "ORDER_NOT_SHIPPED",
+    "ce38011e-b483-11f0-8bd3-b42e991a1961",
+    "в заказе 166.0, на склад не пришло"
+   ]
+  ],
+  "СКД-964-260227": [
+   [
+    "ORDER_FOUND_NOT_BY_REF",
+    "",
+    "заказ СКД-964-260 найден как number:СКД-964-260, ref не совпал с Olymp"
+   ],
+   [
+    "ORDER_NOT_SHIPPED",
+    "e6420cf3-cfae-11f0-8bd5-b42e991a1961",
+    "в заказе 500.0, на склад не пришло"
+   ],
+   [
+    "ORDER_NOT_SHIPPED",
+    "eeb1b4c3-cfae-11f0-8bd5-b42e991a1961",
+    "в заказе 500.0, на склад не пришло"
+   ]
+  ],
+  "СКД-974-260306": [],
+  "СКД-975-260310": [],
+  "СКД-976-260312": [
+   [
+    "ORDER_NOT_SHIPPED",
+    "90edf5ca-9f53-11f0-8bd2-b42e991a1961",
+    "в заказе 4.0, на склад не пришло"
+   ]
+  ],
+  "СКД-993-260330": [
+   [
+    "ORDER_NOT_SHIPPED",
+    "eda1b8e1-a2ac-11f0-8bd3-b42e991a1961",
+    "в заказе 31.0, на склад не пришло"
+   ]
+  ],
+  "СКД-997-260401": [
+   [
+    "ORDER_NOT_SHIPPED",
+    "3e5546d3-a339-11f0-8bd3-b42e991a1961",
+    "в заказе 5.0, на склад не пришло"
+   ],
+   [
+    "ORDER_NOT_SHIPPED",
+    "459d2c31-48f7-11f0-8bbf-503eaa0f5bf0",
+    "в заказе 9.0, на склад не пришло"
+   ],
+   [
+    "ORDER_NOT_SHIPPED",
+    "4b948371-a2ae-11f0-8bd3-b42e991a1961",
+    "в заказе 5.0, на склад не пришло"
+   ]
+  ]
+ },
+ "status": {
+  "ГРП-1-108-250905": "NOT_FOUND",
+  "ГРП-1-120-260115": "OK",
+  "ГРП-1-121-260115": "OK",
+  "ГРП-1-125-260312": "OK",
+  "ГРП-1-130-260615": "NOT_FOUND",
+  "ГРП-1-69-240620": "NOT_FOUND",
+  "ГРП-1-74-240725": "NOT_FOUND",
+  "ГРП-1-93-250619": "NOT_FOUND",
+  "ГРП-1-96-250805": "NOT_FOUND",
+  "ГРП-1-97-250805": "NOT_FOUND",
+  "ГРП-1-98-250805": "NOT_FOUND",
+  "ОПР-3-17-241211": "NOT_BY_REF",
+  "ОПР-3-30-250618": "NOT_BY_REF",
+  "ОПР-3-31-250623": "NOT_BY_REF",
+  "ОПР-3-66-260316": "OK",
+  "ОПР-3-67-260316": "MISMATCH",
+  "ОРП-122-240321": "NOT_FOUND",
+  "ОРП-125-240422": "NOT_FOUND",
+  "ОРП-126-240503": "NOT_FOUND",
+  "СКД-1007-260407": "OK",
+  "СКД-1016-260420": "NOT_FOUND",
+  "СКД-1029-260506": "OK",
+  "СКД-1064-260527": "OK",
+  "СКД-1073-260602": "NOT_FOUND",
+  "СКД-183-231026": "NOT_FOUND",
+  "СКД-190-231110": "NOT_FOUND",
+  "СКД-192-231115": "NOT_FOUND",
+  "СКД-202-231213": "NOT_FOUND",
+  "СКД-204-231214": "NOT_FOUND",
+  "СКД-212-240109": "NOT_FOUND",
+  "СКД-216-240112": "NOT_FOUND",
+  "СКД-217-240112": "NOT_FOUND",
+  "СКД-227-240208": "NOT_FOUND",
+  "СКД-236-240215": "NOT_FOUND",
+  "СКД-240-240226": "NOT_FOUND",
+  "СКД-250-240304": "NOT_FOUND",
+  "СКД-271-240327": "NOT_FOUND",
+  "СКД-272-240327": "NOT_FOUND",
+  "СКД-290-240424": "NOT_FOUND",
+  "СКД-295-240426": "NOT_FOUND",
+  "СКД-296-240426": "NOT_FOUND",
+  "СКД-304-240517": "NOT_FOUND",
+  "СКД-334-240626": "NOT_FOUND",
+  "СКД-335-240626": "NOT_FOUND",
+  "СКД-340-240627": "NOT_FOUND",
+  "СКД-350-240704": "NOT_FOUND",
+  "СКД-358-240711": "NOT_FOUND",
+  "СКД-359-240711": "NOT_FOUND",
+  "СКД-362-240718": "NOT_FOUND",
+  "СКД-381-240813": "NOT_FOUND",
+  "СКД-386-240821": "NOT_FOUND",
+  "СКД-392-240824": "NOT_FOUND",
+  "СКД-398-240830": "NOT_FOUND",
+  "СКД-424-241010": "NOT_FOUND",
+  "СКД-439-241028": "NOT_FOUND",
+  "СКД-476-241204": "NOT_FOUND",
+  "СКД-481-241212": "NOT_FOUND",
+  "СКД-509-250109": "NOT_FOUND",
+  "СКД-514-250114": "NOT_FOUND",
+  "СКД-530-250128": "NOT_FOUND",
+  "СКД-540-250206": "NOT_FOUND",
+  "СКД-543-250210": "NOT_FOUND",
+  "СКД-568-250313": "NOT_FOUND",
+  "СКД-572-250318": "NOT_FOUND",
+  "СКД-601-250415": "NOT_FOUND",
+  "СКД-603-250415": "NOT_FOUND",
+  "СКД-694-250707": "NOT_BY_REF",
+  "СКД-696-250707": "NOT_FOUND",
+  "СКД-697-250707": "NOT_FOUND",
+  "СКД-709-250717": "NOT_FOUND",
+  "СКД-711-250721": "NOT_FOUND",
+  "СКД-719-250730": "NOT_FOUND",
+  "СКД-775-250908": "NOT_FOUND",
+  "СКД-776-250908": "NOT_FOUND",
+  "СКД-789-250917": "NOT_FOUND",
+  "СКД-792-250919": "NOT_FOUND",
+  "СКД-795-250924": "NOT_FOUND",
+  "СКД-799-250926": "OK",
+  "СКД-804-251001": "NOT_FOUND",
+  "СКД-815-251013": "NOT_BY_REF",
+  "СКД-817-251015": "NOT_BY_REF",
+  "СКД-818-251015": "MISMATCH",
+  "СКД-819-251015": "NOT_BY_REF",
+  "СКД-820-251015": "NOT_BY_REF",
+  "СКД-821-251015": "MISMATCH",
+  "СКД-822-251015": "MISMATCH",
+  "СКД-823-251015": "OK",
+  "СКД-825-251015": "NOT_BY_REF",
+  "СКД-826-251015": "NOT_BY_REF",
+  "СКД-827-251015": "OK",
+  "СКД-828-251015": "MISMATCH",
+  "СКД-829-251015": "MISMATCH",
+  "СКД-830-251015": "MISMATCH",
+  "СКД-838-251021": "NOT_BY_REF",
+  "СКД-841-251023": "NOT_FOUND",
+  "СКД-853-251106": "NOT_BY_REF",
+  "СКД-858-251112": "NOT_BY_REF",
+  "СКД-859-251112": "NOT_BY_REF",
+  "СКД-860-251112": "OK",
+  "СКД-861-251113": "NOT_BY_REF",
+  "СКД-873-251128": "OK",
+  "СКД-884-251209": "NOT_FOUND",
+  "СКД-885-251210": "NOT_BY_REF",
+  "СКД-889-251212": "OK",
+  "СКД-910-260115": "NOT_BY_REF",
+  "СКД-912-260116": "MISMATCH",
+  "СКД-913-260116": "OK",
+  "СКД-914-260119": "OK",
+  "СКД-915-260120": "OK",
+  "СКД-917-260121": "OK",
+  "СКД-921-260123": "OK",
+  "СКД-922-260123": "OK",
+  "СКД-930-260202": "NOT_FOUND",
+  "СКД-936-260206": "OK",
+  "СКД-937-260206": "OK",
+  "СКД-938-260209": "OK",
+  "СКД-944-260210": "MISMATCH",
+  "СКД-955-260218": "MISMATCH",
+  "СКД-956-260218": "MISMATCH",
+  "СКД-964-260227": "NOT_BY_REF",
+  "СКД-974-260306": "OK",
+  "СКД-975-260310": "OK",
+  "СКД-976-260312": "OK",
+  "СКД-993-260330": "OK",
+  "СКД-997-260401": "OK"
+ },
+ "by_status": {
+  "NOT_FOUND": [
+   "ГРП-1-108-250905",
+   "ГРП-1-130-260615",
+   "ГРП-1-69-240620",
+   "ГРП-1-74-240725",
+   "ГРП-1-93-250619",
+   "ГРП-1-96-250805",
+   "ГРП-1-97-250805",
+   "ГРП-1-98-250805",
+   "ОРП-122-240321",
+   "ОРП-125-240422",
+   "ОРП-126-240503",
+   "СКД-1016-260420",
+   "СКД-1073-260602",
+   "СКД-183-231026",
+   "СКД-190-231110",
+   "СКД-192-231115",
+   "СКД-202-231213",
+   "СКД-204-231214",
+   "СКД-212-240109",
+   "СКД-216-240112",
+   "СКД-217-240112",
+   "СКД-227-240208",
+   "СКД-236-240215",
+   "СКД-240-240226",
+   "СКД-250-240304",
+   "СКД-271-240327",
+   "СКД-272-240327",
+   "СКД-290-240424",
+   "СКД-295-240426",
+   "СКД-296-240426",
+   "СКД-304-240517",
+   "СКД-334-240626",
+   "СКД-335-240626",
+   "СКД-340-240627",
+   "СКД-350-240704",
+   "СКД-358-240711",
+   "СКД-359-240711",
+   "СКД-362-240718",
+   "СКД-381-240813",
+   "СКД-386-240821",
+   "СКД-392-240824",
+   "СКД-398-240830",
+   "СКД-424-241010",
+   "СКД-439-241028",
+   "СКД-476-241204",
+   "СКД-481-241212",
+   "СКД-509-250109",
+   "СКД-514-250114",
+   "СКД-530-250128",
+   "СКД-540-250206",
+   "СКД-543-250210",
+   "СКД-568-250313",
+   "СКД-572-250318",
+   "СКД-601-250415",
+   "СКД-603-250415",
+   "СКД-696-250707",
+   "СКД-697-250707",
+   "СКД-709-250717",
+   "СКД-711-250721",
+   "СКД-719-250730",
+   "СКД-775-250908",
+   "СКД-776-250908",
+   "СКД-789-250917",
+   "СКД-792-250919",
+   "СКД-795-250924",
+   "СКД-804-251001",
+   "СКД-841-251023",
+   "СКД-884-251209",
+   "СКД-930-260202"
+  ],
+  "OK": [
+   "ГРП-1-120-260115",
+   "ГРП-1-121-260115",
+   "ГРП-1-125-260312",
+   "ОПР-3-66-260316",
+   "СКД-1007-260407",
+   "СКД-1029-260506",
+   "СКД-1064-260527",
+   "СКД-799-250926",
+   "СКД-823-251015",
+   "СКД-827-251015",
+   "СКД-860-251112",
+   "СКД-873-251128",
+   "СКД-889-251212",
+   "СКД-913-260116",
+   "СКД-914-260119",
+   "СКД-915-260120",
+   "СКД-917-260121",
+   "СКД-921-260123",
+   "СКД-922-260123",
+   "СКД-936-260206",
+   "СКД-937-260206",
+   "СКД-938-260209",
+   "СКД-974-260306",
+   "СКД-975-260310",
+   "СКД-976-260312",
+   "СКД-993-260330",
+   "СКД-997-260401"
+  ],
+  "NOT_BY_REF": [
+   "ОПР-3-17-241211",
+   "ОПР-3-30-250618",
+   "ОПР-3-31-250623",
+   "СКД-694-250707",
+   "СКД-815-251013",
+   "СКД-817-251015",
+   "СКД-819-251015",
+   "СКД-820-251015",
+   "СКД-825-251015",
+   "СКД-826-251015",
+   "СКД-838-251021",
+   "СКД-853-251106",
+   "СКД-858-251112",
+   "СКД-859-251112",
+   "СКД-861-251113",
+   "СКД-885-251210",
+   "СКД-910-260115",
+   "СКД-964-260227"
+  ],
+  "MISMATCH": [
+   "ОПР-3-67-260316",
+   "СКД-818-251015",
+   "СКД-821-251015",
+   "СКД-822-251015",
+   "СКД-828-251015",
+   "СКД-829-251015",
+   "СКД-830-251015",
+   "СКД-912-260116",
+   "СКД-944-260210",
+   "СКД-955-260218",
+   "СКД-956-260218"
+  ]
+ },
+ "unbound_count": 317
+}

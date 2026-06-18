@@ -1,0 +1,879 @@
+
+### ГРП-1-108-250905  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=4323a66d-6a11-11f1-8bdb-503eaa0f5bf0
+    olymp_lines=1 no_erp=0
+      [O--] 402b95da-3bba-11f0-8bbb-503eaa0f5bf0 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_REF404  :: deal_ref_key_erp есть, но заказа в 1С нет
+
+### ГРП-1-120-260115  [OK]  how=deal_ref_key_erp ref_match=True number=ПК00-000023
+    deal_ref_key_erp=f8d01eff-423b-11f1-8bd9-b42e991a1961
+    olymp_lines=1 no_erp=0
+      [OZ-] 02c0e17d-a2ab-11f0-8bd3-b42e991a1961 oq=7.0 mq=None docs= | Синхронный бесколлекторный электродвигатель с пост
+      ! ORDER_NOT_SHIPPED 02c0e17d-a2ab-11f0-8bd3-b42e991a1961 :: в заказе 7.0, на склад не пришло
+
+### ГРП-1-121-260115  [OK]  how=deal_ref_key_erp ref_match=True number=ПК00-000015
+    deal_ref_key_erp=f6f8c3e0-22ac-11f1-8bd7-b42e991a1961
+    olymp_lines=2 no_erp=0
+      [OZ-] 7ee5466b-a340-11f0-8bd3-b42e991a1961 oq=6.0 mq=None docs= | Синхронный бесколлекторный электродвигатель с пост
+      ! ORDER_NOT_SHIPPED 7ee5466b-a340-11f0-8bd3-b42e991a1961 :: в заказе 6.0, на склад не пришло
+
+### ГРП-1-125-260312  [OK]  how=deal_ref_key_erp ref_match=True number=ГРП-1-125-2
+    deal_ref_key_erp=a26aaceb-21e8-11f1-8bd7-b42e991a1961
+    olymp_lines=1 no_erp=0
+      [OZM] 402b95da-3bba-11f0-8bbb-503eaa0f5bf0 oq=1.0 mq=1.0 docs=АТ00-000290 | Роботизированный комплекс «Ортез-1» для восстановл
+
+### ГРП-1-130-260615  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=b79ec407-6a30-11f1-8bdb-503eaa0f5bf0
+    olymp_lines=1 no_erp=0
+      [O--] 7bf35e6c-a341-11f0-8bd3-b42e991a1961 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_REF404  :: deal_ref_key_erp есть, но заказа в 1С нет
+
+### ГРП-1-69-240620  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=3f40ad62-6a11-11f1-8bdb-503eaa0f5bf0
+    olymp_lines=2 no_erp=1
+      [O--] 402b95da-3bba-11f0-8bbb-503eaa0f5bf0 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_REF404  :: deal_ref_key_erp есть, но заказа в 1С нет
+      ! NO_ERP_IN_CSV  :: 1 строк Olymp без nomenclature_ref_key_erp
+
+### ГРП-1-74-240725  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=2 no_erp=1
+      [O--] 402b95da-3bba-11f0-8bbb-503eaa0f5bf0 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+      ! NO_ERP_IN_CSV  :: 1 строк Olymp без nomenclature_ref_key_erp
+
+### ГРП-1-93-250619  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=4323a5dd-6a11-11f1-8bdb-503eaa0f5bf0
+    olymp_lines=1 no_erp=0
+      [O--] 402b95da-3bba-11f0-8bbb-503eaa0f5bf0 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_REF404  :: deal_ref_key_erp есть, но заказа в 1С нет
+
+### ГРП-1-96-250805  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=4323a637-6a11-11f1-8bdb-503eaa0f5bf0
+    olymp_lines=1 no_erp=0
+      [O--] 402b95da-3bba-11f0-8bbb-503eaa0f5bf0 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_REF404  :: deal_ref_key_erp есть, но заказа в 1С нет
+
+### ГРП-1-97-250805  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=4323a649-6a11-11f1-8bdb-503eaa0f5bf0
+    olymp_lines=1 no_erp=0
+      [O--] 402b95da-3bba-11f0-8bbb-503eaa0f5bf0 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_REF404  :: deal_ref_key_erp есть, но заказа в 1С нет
+
+### ГРП-1-98-250805  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=4323a65b-6a11-11f1-8bdb-503eaa0f5bf0
+    olymp_lines=1 no_erp=0
+      [O--] 402b95da-3bba-11f0-8bbb-503eaa0f5bf0 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_REF404  :: deal_ref_key_erp есть, но заказа в 1С нет
+
+### ОПР-3-17-241211  [NOT_BY_REF]  how=prefix:ОПР-3- ref_match=False number=ОПР-3-73-26
+    deal_ref_key_erp=4323a5b9-6a11-11f1-8bdb-503eaa0f5bf0
+    olymp_lines=1 no_erp=0
+      [O--] 402b95da-3bba-11f0-8bbb-503eaa0f5bf0 oq=None mq=None docs= | 
+      [-Z-] bfa47aad-d26e-11f0-8bd5-b42e991a1961 oq=1.0 mq=None docs= | Роботизированный комплекс «Ортез-1» для восстановл
+      ! ORDER_FOUND_NOT_BY_REF  :: заказ ОПР-3-73-26 найден как prefix:ОПР-3-, ref не совпал с Olymp
+      ! OLYMP_NOT_IN_ORDER 402b95da-3bba-11f0-8bbb-503eaa0f5bf0 :: GUID в Olymp, нет в заказе
+      ! ORDER_NOT_IN_OLYMP bfa47aad-d26e-11f0-8bd5-b42e991a1961 :: GUID в заказе, нет в Olymp
+      ! ORDER_NOT_SHIPPED bfa47aad-d26e-11f0-8bd5-b42e991a1961 :: в заказе 1.0, на склад не пришло
+
+### ОПР-3-30-250618  [NOT_BY_REF]  how=prefix:ОПР-3- ref_match=False number=ОПР-3-73-26
+    deal_ref_key_erp=4323a5cb-6a11-11f1-8bdb-503eaa0f5bf0
+    olymp_lines=1 no_erp=0
+      [O--] 402b95da-3bba-11f0-8bbb-503eaa0f5bf0 oq=None mq=None docs= | 
+      [-Z-] bfa47aad-d26e-11f0-8bd5-b42e991a1961 oq=1.0 mq=None docs= | Роботизированный комплекс «Ортез-1» для восстановл
+      ! ORDER_FOUND_NOT_BY_REF  :: заказ ОПР-3-73-26 найден как prefix:ОПР-3-, ref не совпал с Olymp
+      ! OLYMP_NOT_IN_ORDER 402b95da-3bba-11f0-8bbb-503eaa0f5bf0 :: GUID в Olymp, нет в заказе
+      ! ORDER_NOT_IN_OLYMP bfa47aad-d26e-11f0-8bd5-b42e991a1961 :: GUID в заказе, нет в Olymp
+      ! ORDER_NOT_SHIPPED bfa47aad-d26e-11f0-8bd5-b42e991a1961 :: в заказе 1.0, на склад не пришло
+
+### ОПР-3-31-250623  [NOT_BY_REF]  how=prefix:ОПР-3- ref_match=False number=ОПР-3-73-26
+    deal_ref_key_erp=4323a5ef-6a11-11f1-8bdb-503eaa0f5bf0
+    olymp_lines=1 no_erp=0
+      [O--] 402b95da-3bba-11f0-8bbb-503eaa0f5bf0 oq=None mq=None docs= | 
+      [-Z-] bfa47aad-d26e-11f0-8bd5-b42e991a1961 oq=1.0 mq=None docs= | Роботизированный комплекс «Ортез-1» для восстановл
+      ! ORDER_FOUND_NOT_BY_REF  :: заказ ОПР-3-73-26 найден как prefix:ОПР-3-, ref не совпал с Olymp
+      ! OLYMP_NOT_IN_ORDER 402b95da-3bba-11f0-8bbb-503eaa0f5bf0 :: GUID в Olymp, нет в заказе
+      ! ORDER_NOT_IN_OLYMP bfa47aad-d26e-11f0-8bd5-b42e991a1961 :: GUID в заказе, нет в Olymp
+      ! ORDER_NOT_SHIPPED bfa47aad-d26e-11f0-8bd5-b42e991a1961 :: в заказе 1.0, на склад не пришло
+
+### ОПР-3-66-260316  [OK]  how=deal_ref_key_erp ref_match=True number=АТ00-000011
+    deal_ref_key_erp=b7172771-21ec-11f1-8bd7-b42e991a1961
+    olymp_lines=1 no_erp=0
+      [OZ-] 402b95da-3bba-11f0-8bbb-503eaa0f5bf0 oq=1.0 mq=None docs= | Роботизированный комплекс «Ортез-1» для восстановл
+      ! ORDER_NOT_SHIPPED 402b95da-3bba-11f0-8bbb-503eaa0f5bf0 :: в заказе 1.0, на склад не пришло
+
+### ОПР-3-67-260316  [MISMATCH]  how=deal_ref_key_erp ref_match=True number=ОПР-3-73-26
+    deal_ref_key_erp=6aee0b39-21f5-11f1-8bd7-b42e991a1961
+    olymp_lines=1 no_erp=0
+      [O--] 402b95da-3bba-11f0-8bbb-503eaa0f5bf0 oq=None mq=None docs= | 
+      [-Z-] bfa47aad-d26e-11f0-8bd5-b42e991a1961 oq=1.0 mq=None docs= | Роботизированный комплекс «Ортез-1» для восстановл
+      ! OLYMP_NOT_IN_ORDER 402b95da-3bba-11f0-8bbb-503eaa0f5bf0 :: GUID в Olymp, нет в заказе
+      ! ORDER_NOT_IN_OLYMP bfa47aad-d26e-11f0-8bd5-b42e991a1961 :: GUID в заказе, нет в Olymp
+      ! ORDER_NOT_SHIPPED bfa47aad-d26e-11f0-8bd5-b42e991a1961 :: в заказе 1.0, на склад не пришло
+
+### ОРП-122-240321  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=3cc77f40-6a11-11f1-8bdb-503eaa0f5bf0
+    olymp_lines=1 no_erp=0
+      [O--] 402b95da-3bba-11f0-8bbb-503eaa0f5bf0 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_REF404  :: deal_ref_key_erp есть, но заказа в 1С нет
+
+### ОРП-125-240422  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=3f40972a-6a11-11f1-8bdb-503eaa0f5bf0
+    olymp_lines=2 no_erp=1
+      [O--] 402b95da-3bba-11f0-8bbb-503eaa0f5bf0 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_REF404  :: deal_ref_key_erp есть, но заказа в 1С нет
+      ! NO_ERP_IN_CSV  :: 1 строк Olymp без nomenclature_ref_key_erp
+
+### ОРП-126-240503  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=3f409eec-6a11-11f1-8bdb-503eaa0f5bf0
+    olymp_lines=2 no_erp=1
+      [O--] 402b95da-3bba-11f0-8bbb-503eaa0f5bf0 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_REF404  :: deal_ref_key_erp есть, но заказа в 1С нет
+      ! NO_ERP_IN_CSV  :: 1 строк Olymp без nomenclature_ref_key_erp
+
+### СКД-1007-260407  [OK]  how=deal_ref_key_erp ref_match=True number=СКД-1007-26
+    deal_ref_key_erp=228894cc-34bf-11f1-8bd8-b42e991a1961
+    olymp_lines=1 no_erp=0
+      [OZ-] 9b9e6a16-a2a9-11f0-8bd3-b42e991a1961 oq=1.0 mq=None docs= | Синхронный бесколлекторный электродвигатель с пост
+      ! ORDER_NOT_SHIPPED 9b9e6a16-a2a9-11f0-8bd3-b42e991a1961 :: в заказе 1.0, на склад не пришло
+
+### СКД-1016-260420  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=1 no_erp=0
+      [O--] f1d607c5-a2ab-11f0-8bd3-b42e991a1961 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+
+### СКД-1029-260506  [OK]  how=deal_ref_key_erp ref_match=True number=СКД-1029-26
+    deal_ref_key_erp=93b50e7d-4934-11f1-8bd9-b42e991a1961
+    olymp_lines=1 no_erp=0
+      [OZ-] bfb734cd-13a8-11f1-8bd6-b42e991a1961 oq=1.0 mq=None docs= | Синхронный бесколлекторный электродвигатель с пост
+      ! ORDER_NOT_SHIPPED bfb734cd-13a8-11f1-8bd6-b42e991a1961 :: в заказе 1.0, на склад не пришло
+
+### СКД-1064-260527  [OK]  how=deal_ref_key_erp ref_match=True number=ПКЦБ-000033
+    deal_ref_key_erp=81d9d730-5b56-11f1-8bda-503eaa0f5bf0
+    olymp_lines=3 no_erp=0
+      [OZ-] eda1b8e1-a2ac-11f0-8bd3-b42e991a1961 oq=14.0 mq=None docs= | Синхронный бесколлекторный электродвигатель с пост
+      ! ORDER_NOT_SHIPPED eda1b8e1-a2ac-11f0-8bd3-b42e991a1961 :: в заказе 14.0, на склад не пришло
+
+### СКД-1073-260602  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=c103c121-5e54-11f1-8bda-503eaa0f5bf0
+    olymp_lines=1 no_erp=0
+      [O--] 402b95da-3bba-11f0-8bbb-503eaa0f5bf0 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_REF404  :: deal_ref_key_erp есть, но заказа в 1С нет
+
+### СКД-183-231026  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=1 no_erp=0
+      [O--] c79e5a84-2042-11f0-8bb7-b42e991a1961 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+
+### СКД-190-231110  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=2 no_erp=2
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+      ! NO_ERP_IN_CSV  :: 2 строк Olymp без nomenclature_ref_key_erp
+
+### СКД-192-231115  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=1 no_erp=0
+      [O--] c79e5a84-2042-11f0-8bb7-b42e991a1961 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+
+### СКД-202-231213  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=7 no_erp=7
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+      ! NO_ERP_IN_CSV  :: 7 строк Olymp без nomenclature_ref_key_erp
+
+### СКД-204-231214  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=1 no_erp=0
+      [O--] 29a2f35e-236a-11f0-8bb8-b42e991a1961 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+
+### СКД-212-240109  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=1 no_erp=1
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+      ! NO_ERP_IN_CSV  :: 1 строк Olymp без nomenclature_ref_key_erp
+
+### СКД-216-240112  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=3 no_erp=3
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+      ! NO_ERP_IN_CSV  :: 3 строк Olymp без nomenclature_ref_key_erp
+
+### СКД-217-240112  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=1 no_erp=0
+      [O--] 29a2f35e-236a-11f0-8bb8-b42e991a1961 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+
+### СКД-227-240208  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=8 no_erp=8
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+      ! NO_ERP_IN_CSV  :: 8 строк Olymp без nomenclature_ref_key_erp
+
+### СКД-236-240215  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=8 no_erp=8
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+      ! NO_ERP_IN_CSV  :: 8 строк Olymp без nomenclature_ref_key_erp
+
+### СКД-240-240226  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=3ac06167-6a11-11f1-8bdb-503eaa0f5bf0
+    olymp_lines=1 no_erp=0
+      [O--] 402b95da-3bba-11f0-8bbb-503eaa0f5bf0 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_REF404  :: deal_ref_key_erp есть, но заказа в 1С нет
+
+### СКД-250-240304  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=5 no_erp=5
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+      ! NO_ERP_IN_CSV  :: 5 строк Olymp без nomenclature_ref_key_erp
+
+### СКД-271-240327  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=3cc78f69-6a11-11f1-8bdb-503eaa0f5bf0
+    olymp_lines=2 no_erp=1
+      [O--] 402b95da-3bba-11f0-8bbb-503eaa0f5bf0 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_REF404  :: deal_ref_key_erp есть, но заказа в 1С нет
+      ! NO_ERP_IN_CSV  :: 1 строк Olymp без nomenclature_ref_key_erp
+
+### СКД-272-240327  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=3cc79cc8-6a11-11f1-8bdb-503eaa0f5bf0
+    olymp_lines=2 no_erp=1
+      [O--] 402b95da-3bba-11f0-8bbb-503eaa0f5bf0 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_REF404  :: deal_ref_key_erp есть, но заказа в 1С нет
+      ! NO_ERP_IN_CSV  :: 1 строк Olymp без nomenclature_ref_key_erp
+
+### СКД-290-240424  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=13 no_erp=13
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+      ! NO_ERP_IN_CSV  :: 13 строк Olymp без nomenclature_ref_key_erp
+
+### СКД-295-240426  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=1 no_erp=0
+      [O--] 29a2f35e-236a-11f0-8bb8-b42e991a1961 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+
+### СКД-296-240426  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=2 no_erp=2
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+      ! NO_ERP_IN_CSV  :: 2 строк Olymp без nomenclature_ref_key_erp
+
+### СКД-304-240517  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=3f40ab3d-6a11-11f1-8bdb-503eaa0f5bf0
+    olymp_lines=2 no_erp=1
+      [O--] 402b95da-3bba-11f0-8bbb-503eaa0f5bf0 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_REF404  :: deal_ref_key_erp есть, но заказа в 1С нет
+      ! NO_ERP_IN_CSV  :: 1 строк Olymp без nomenclature_ref_key_erp
+
+### СКД-334-240626  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=11 no_erp=11
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+      ! NO_ERP_IN_CSV  :: 11 строк Olymp без nomenclature_ref_key_erp
+
+### СКД-335-240626  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=9 no_erp=9
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+      ! NO_ERP_IN_CSV  :: 9 строк Olymp без nomenclature_ref_key_erp
+
+### СКД-340-240627  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=1 no_erp=0
+      [O--] c79e5a84-2042-11f0-8bb7-b42e991a1961 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+
+### СКД-350-240704  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=1 no_erp=0
+      [O--] 29a2f35e-236a-11f0-8bb8-b42e991a1961 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+
+### СКД-358-240711  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=3 no_erp=3
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+      ! NO_ERP_IN_CSV  :: 3 строк Olymp без nomenclature_ref_key_erp
+
+### СКД-359-240711  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=1 no_erp=0
+      [O--] c79e5a84-2042-11f0-8bb7-b42e991a1961 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+
+### СКД-362-240718  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=1 no_erp=1
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+      ! NO_ERP_IN_CSV  :: 1 строк Olymp без nomenclature_ref_key_erp
+
+### СКД-381-240813  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=16 no_erp=0
+      [O--] c79e5a84-2042-11f0-8bb7-b42e991a1961 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+
+### СКД-386-240821  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=8 no_erp=8
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+      ! NO_ERP_IN_CSV  :: 8 строк Olymp без nomenclature_ref_key_erp
+
+### СКД-392-240824  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=7 no_erp=7
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+      ! NO_ERP_IN_CSV  :: 7 строк Olymp без nomenclature_ref_key_erp
+
+### СКД-398-240830  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=3f40ad74-6a11-11f1-8bdb-503eaa0f5bf0
+    olymp_lines=1 no_erp=0
+      [O--] 402b95da-3bba-11f0-8bbb-503eaa0f5bf0 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_REF404  :: deal_ref_key_erp есть, но заказа в 1С нет
+
+### СКД-424-241010  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=1 no_erp=0
+      [O--] 29a2f35e-236a-11f0-8bb8-b42e991a1961 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+
+### СКД-439-241028  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=1 no_erp=0
+      [O--] 29a2f35e-236a-11f0-8bb8-b42e991a1961 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+
+### СКД-476-241204  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=1 no_erp=0
+      [O--] 1d539636-d980-11f0-8bd5-b42e991a1961 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+
+### СКД-481-241212  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=7 no_erp=7
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+      ! NO_ERP_IN_CSV  :: 7 строк Olymp без nomenclature_ref_key_erp
+
+### СКД-509-250109  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=1 no_erp=0
+      [O--] 87dac3cc-d986-11f0-8bd5-b42e991a1961 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+
+### СКД-514-250114  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=5 no_erp=0
+      [O--] 90bfcd7a-cfad-11f0-8bd5-b42e991a1961 oq=None mq=None docs= | 
+      [O--] 983a17f5-cfad-11f0-8bd5-b42e991a1961 oq=None mq=None docs= | 
+      [O--] a687e189-cfad-11f0-8bd5-b42e991a1961 oq=None mq=None docs= | 
+      [O--] b3dcd47a-cfad-11f0-8bd5-b42e991a1961 oq=None mq=None docs= | 
+      [O--] c0d38a21-cfad-11f0-8bd5-b42e991a1961 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+
+### СКД-530-250128  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=1 no_erp=0
+      [O--] b42200e4-c8f6-11f0-8bd5-b42e991a1961 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+
+### СКД-540-250206  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=2 no_erp=0
+      [O--] e6420cf3-cfae-11f0-8bd5-b42e991a1961 oq=None mq=None docs= | 
+      [O--] eeb1b4c3-cfae-11f0-8bd5-b42e991a1961 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+
+### СКД-543-250210  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=2 no_erp=2
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+      ! NO_ERP_IN_CSV  :: 2 строк Olymp без nomenclature_ref_key_erp
+
+### СКД-568-250313  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=1 no_erp=1
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+      ! NO_ERP_IN_CSV  :: 1 строк Olymp без nomenclature_ref_key_erp
+
+### СКД-572-250318  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=1 no_erp=0
+      [O--] 29a2f35e-236a-11f0-8bb8-b42e991a1961 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+
+### СКД-601-250415  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=1 no_erp=0
+      [O--] 29a2f35e-236a-11f0-8bb8-b42e991a1961 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+
+### СКД-603-250415  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=2 no_erp=0
+      [O--] 3a699100-cfad-11f0-8bd5-b42e991a1961 oq=None mq=None docs= | 
+      [O--] 423da10d-cfad-11f0-8bd5-b42e991a1961 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+
+### СКД-694-250707  [NOT_BY_REF]  how=number:СКД-694-250 ref_match=False number=СКД-694-250
+    deal_ref_key_erp=
+    olymp_lines=8 no_erp=0
+      [OZM] 29a2f35e-236a-11f0-8bb8-b42e991a1961 oq=42.0 mq=27.0 docs=ПК00-000160,ПК00-000161,ПК00-000182,ПК00 | Синхронный бесколлекторный электродвигатель с пост
+      [-ZM] 580462e6-236d-11f0-8bb8-b42e991a1961 oq=64.0 mq=6.0 docs=ПК00-000259,ПК00-000444,ПК00-000445 | Синхронный бесколлекторный электродвигатель с пост
+      [-Z-] a36d0b4d-2335-11f0-8bb8-b42e991a1961 oq=21.0 mq=None docs= | Синхронный бесколлекторный электродвигатель с пост
+      ! ORDER_FOUND_NOT_BY_REF  :: заказ СКД-694-250 найден как number:СКД-694-250, ref не совпал с Olymp
+      ! QTY_MOVE_LT_ORDER 29a2f35e-236a-11f0-8bb8-b42e991a1961 :: склад 27.0 < заказ 42.0 (частично)
+      ! ORDER_NOT_IN_OLYMP 580462e6-236d-11f0-8bb8-b42e991a1961 :: GUID в заказе, нет в Olymp
+      ! MOVE_NOT_IN_OLYMP 580462e6-236d-11f0-8bb8-b42e991a1961 :: на склад пришло (qty 6.0), нет в Olymp
+      ! QTY_MOVE_LT_ORDER 580462e6-236d-11f0-8bb8-b42e991a1961 :: склад 6.0 < заказ 64.0 (частично)
+      ! ORDER_NOT_IN_OLYMP a36d0b4d-2335-11f0-8bb8-b42e991a1961 :: GUID в заказе, нет в Olymp
+      ! ORDER_NOT_SHIPPED a36d0b4d-2335-11f0-8bb8-b42e991a1961 :: в заказе 21.0, на склад не пришло
+
+### СКД-696-250707  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=4323a601-6a11-11f1-8bdb-503eaa0f5bf0
+    olymp_lines=1 no_erp=0
+      [O--] 402b95da-3bba-11f0-8bbb-503eaa0f5bf0 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_REF404  :: deal_ref_key_erp есть, но заказа в 1С нет
+
+### СКД-697-250707  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=4323a613-6a11-11f1-8bdb-503eaa0f5bf0
+    olymp_lines=1 no_erp=0
+      [O--] 402b95da-3bba-11f0-8bbb-503eaa0f5bf0 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_REF404  :: deal_ref_key_erp есть, но заказа в 1С нет
+
+### СКД-709-250717  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=4323a625-6a11-11f1-8bdb-503eaa0f5bf0
+    olymp_lines=1 no_erp=0
+      [O--] 402b95da-3bba-11f0-8bbb-503eaa0f5bf0 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_REF404  :: deal_ref_key_erp есть, но заказа в 1С нет
+
+### СКД-711-250721  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=1 no_erp=0
+      [O--] 29a2f35e-236a-11f0-8bb8-b42e991a1961 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+
+### СКД-719-250730  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=1 no_erp=0
+      [O--] c79e5a84-2042-11f0-8bb7-b42e991a1961 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+
+### СКД-775-250908  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=1 no_erp=0
+      [O--] 29a2f35e-236a-11f0-8bb8-b42e991a1961 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+
+### СКД-776-250908  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=1 no_erp=0
+      [O--] c79e5a84-2042-11f0-8bb7-b42e991a1961 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+
+### СКД-789-250917  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=2 no_erp=0
+      [O--] e6420cf3-cfae-11f0-8bd5-b42e991a1961 oq=None mq=None docs= | 
+      [O--] eeb1b4c3-cfae-11f0-8bd5-b42e991a1961 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+
+### СКД-792-250919  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=494e6947-6a11-11f1-8bdb-503eaa0f5bf0
+    olymp_lines=1 no_erp=0
+      [O--] 402b95da-3bba-11f0-8bbb-503eaa0f5bf0 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_REF404  :: deal_ref_key_erp есть, но заказа в 1С нет
+
+### СКД-795-250924  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=2 no_erp=0
+      [O--] 3c759139-9925-11f0-8bd2-b42e991a1961 oq=None mq=None docs= | 
+      [O--] 7dc50eae-9924-11f0-8bd2-b42e991a1961 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+
+### СКД-799-250926  [OK]  how=deal_ref_key_erp ref_match=True number=ПК00-000026
+    deal_ref_key_erp=77fe865c-21cb-11f1-8bd7-b42e991a1961
+    olymp_lines=67 no_erp=0
+      [OZ-] 3e5546d3-a339-11f0-8bd3-b42e991a1961 oq=110.0 mq=None docs= | Синхронный бесколлекторный электродвигатель с пост
+      [OZ-] 4b948371-a2ae-11f0-8bd3-b42e991a1961 oq=303.0 mq=None docs= | Синхронный бесколлекторный электродвигатель с пост
+      [OZ-] f1e05619-a33f-11f0-8bd3-b42e991a1961 oq=202.0 mq=None docs= | Синхронный бесколлекторный электродвигатель с пост
+      ! ORDER_NOT_SHIPPED 3e5546d3-a339-11f0-8bd3-b42e991a1961 :: в заказе 110.0, на склад не пришло
+      ! ORDER_NOT_SHIPPED 4b948371-a2ae-11f0-8bd3-b42e991a1961 :: в заказе 303.0, на склад не пришло
+      ! ORDER_NOT_SHIPPED f1e05619-a33f-11f0-8bd3-b42e991a1961 :: в заказе 202.0, на склад не пришло
+
+### СКД-804-251001  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=3 no_erp=0
+      [O--] b6fd3860-9e80-11f0-8bd2-b42e991a1961 oq=None mq=None docs= | 
+      [O--] c46e64ec-9e80-11f0-8bd2-b42e991a1961 oq=None mq=None docs= | 
+      [O--] ca814340-9e80-11f0-8bd2-b42e991a1961 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+
+### СКД-815-251013  [NOT_BY_REF]  how=number:СКД-815-251 ref_match=False number=СКД-815-251
+    deal_ref_key_erp=
+    olymp_lines=5 no_erp=0
+      [OZM] 459d2c31-48f7-11f0-8bbf-503eaa0f5bf0 oq=30.0 mq=24.0 docs=АТ00-000176,АТ00-000181,ПК00-000294,ПК00 | Синхронный бесколлекторный электродвигатель с пост
+      [--M] 5ae9da62-235a-11f0-8bb8-b42e991a1961 oq=None mq=6.0 docs=ПК00-000274,ПК00-000365 | Синхронный бесколлекторный электродвигатель с пост
+      [--M] 6d94c5cd-1ea3-11f0-8bb7-b42e991a1961 oq=None mq=1.0 docs=АТ00-000101 | Синхронный бесколлекторный электродвигатель с пост
+      [-ZM] ce38011e-b483-11f0-8bd3-b42e991a1961 oq=30.0 mq=26.0 docs=АТ00-000110,ПК00-000278,ПК00-000366,ПК00 | Синхронный бесколлекторный электродвигатель с пост
+      [--M] d888ef91-a2ac-11f0-8bd3-b42e991a1961 oq=None mq=1.0 docs=ПК00-000264 | Синхронный бесколлекторный электродвигатель с пост
+      ! ORDER_FOUND_NOT_BY_REF  :: заказ СКД-815-251 найден как number:СКД-815-251, ref не совпал с Olymp
+      ! QTY_MOVE_LT_ORDER 459d2c31-48f7-11f0-8bbf-503eaa0f5bf0 :: склад 24.0 < заказ 30.0 (частично)
+      ! MOVE_NOT_IN_ORDER 5ae9da62-235a-11f0-8bb8-b42e991a1961 :: на склад пришло (qty 6.0), нет в заказе
+      ! MOVE_NOT_IN_OLYMP 5ae9da62-235a-11f0-8bb8-b42e991a1961 :: на склад пришло (qty 6.0), нет в Olymp
+      ! MOVE_NOT_IN_ORDER 6d94c5cd-1ea3-11f0-8bb7-b42e991a1961 :: на склад пришло (qty 1.0), нет в заказе
+      ! MOVE_NOT_IN_OLYMP 6d94c5cd-1ea3-11f0-8bb7-b42e991a1961 :: на склад пришло (qty 1.0), нет в Olymp
+      ! ORDER_NOT_IN_OLYMP ce38011e-b483-11f0-8bd3-b42e991a1961 :: GUID в заказе, нет в Olymp
+      ! MOVE_NOT_IN_OLYMP ce38011e-b483-11f0-8bd3-b42e991a1961 :: на склад пришло (qty 26.0), нет в Olymp
+      ! QTY_MOVE_LT_ORDER ce38011e-b483-11f0-8bd3-b42e991a1961 :: склад 26.0 < заказ 30.0 (частично)
+      ! MOVE_NOT_IN_ORDER d888ef91-a2ac-11f0-8bd3-b42e991a1961 :: на склад пришло (qty 1.0), нет в заказе
+      ! MOVE_NOT_IN_OLYMP d888ef91-a2ac-11f0-8bd3-b42e991a1961 :: на склад пришло (qty 1.0), нет в Olymp
+
+### СКД-817-251015  [NOT_BY_REF]  how=number:СКД-817-251 ref_match=False number=СКД-817-251
+    deal_ref_key_erp=
+    olymp_lines=1 no_erp=0
+      [O--] 29a2f35e-236a-11f0-8bb8-b42e991a1961 oq=None mq=None docs= | 
+      [-Z-] 61bd4ce4-a340-11f0-8bd3-b42e991a1961 oq=20.0 mq=None docs= | Синхронный бесколлекторный электродвигатель с пост
+      ! ORDER_FOUND_NOT_BY_REF  :: заказ СКД-817-251 найден как number:СКД-817-251, ref не совпал с Olymp
+      ! OLYMP_NOT_IN_ORDER 29a2f35e-236a-11f0-8bb8-b42e991a1961 :: GUID в Olymp, нет в заказе
+      ! ORDER_NOT_IN_OLYMP 61bd4ce4-a340-11f0-8bd3-b42e991a1961 :: GUID в заказе, нет в Olymp
+      ! ORDER_NOT_SHIPPED 61bd4ce4-a340-11f0-8bd3-b42e991a1961 :: в заказе 20.0, на склад не пришло
+
+### СКД-818-251015  [MISMATCH]  how=deal_ref_key_erp ref_match=True number=СКД-818-251
+    deal_ref_key_erp=53bd7652-ae2f-11f0-8bd3-b42e991a1961
+    olymp_lines=1 no_erp=0
+      [--M] 29a2f35e-236a-11f0-8bb8-b42e991a1961 oq=None mq=10.0 docs=ПК00-000257 | Синхронный бесколлекторный электродвигатель с пост
+      [--M] 4600a433-a340-11f0-8bd3-b42e991a1961 oq=None mq=10.0 docs=ПК00-000257 | Синхронный бесколлекторный электродвигатель с пост
+      [OZ-] 61bd4ce4-a340-11f0-8bd3-b42e991a1961 oq=20.0 mq=None docs= | Синхронный бесколлекторный электродвигатель с пост
+      ! MOVE_NOT_IN_ORDER 29a2f35e-236a-11f0-8bb8-b42e991a1961 :: на склад пришло (qty 10.0), нет в заказе
+      ! MOVE_NOT_IN_OLYMP 29a2f35e-236a-11f0-8bb8-b42e991a1961 :: на склад пришло (qty 10.0), нет в Olymp
+      ! MOVE_NOT_IN_ORDER 4600a433-a340-11f0-8bd3-b42e991a1961 :: на склад пришло (qty 10.0), нет в заказе
+      ! MOVE_NOT_IN_OLYMP 4600a433-a340-11f0-8bd3-b42e991a1961 :: на склад пришло (qty 10.0), нет в Olymp
+      ! ORDER_NOT_SHIPPED 61bd4ce4-a340-11f0-8bd3-b42e991a1961 :: в заказе 20.0, на склад не пришло
+
+### СКД-819-251015  [NOT_BY_REF]  how=number:СКД-819-251 ref_match=False number=СКД-819-251
+    deal_ref_key_erp=f90196db-60cb-11f1-8bdb-503eaa0f5bf0
+    olymp_lines=1 no_erp=0
+      [OZM] 4600a433-a340-11f0-8bd3-b42e991a1961 oq=20.0 mq=20.0 docs=ПК00-000273 | Синхронный бесколлекторный электродвигатель с пост
+      ! ORDER_FOUND_NOT_BY_REF  :: заказ СКД-819-251 найден как number:СКД-819-251, ref не совпал с Olymp
+
+### СКД-820-251015  [NOT_BY_REF]  how=number:СКД-820-251 ref_match=False number=СКД-820-251
+    deal_ref_key_erp=9984a901-186b-11f1-8bd6-b42e991a1961
+    olymp_lines=2 no_erp=0
+      [O--] 4600a433-a340-11f0-8bd3-b42e991a1961 oq=None mq=None docs= | 
+      [-ZM] 61bd4ce4-a340-11f0-8bd3-b42e991a1961 oq=20.0 mq=20.0 docs=АТ00-000155,АТ00-000175,АТ00-000226,АТ00 | Синхронный бесколлекторный электродвигатель с пост
+      ! ORDER_FOUND_NOT_BY_REF  :: заказ СКД-820-251 найден как number:СКД-820-251, ref не совпал с Olymp
+      ! OLYMP_NOT_IN_ORDER 4600a433-a340-11f0-8bd3-b42e991a1961 :: GUID в Olymp, нет в заказе
+      ! ORDER_NOT_IN_OLYMP 61bd4ce4-a340-11f0-8bd3-b42e991a1961 :: GUID в заказе, нет в Olymp
+      ! MOVE_NOT_IN_OLYMP 61bd4ce4-a340-11f0-8bd3-b42e991a1961 :: на склад пришло (qty 20.0), нет в Olymp
+
+### СКД-821-251015  [MISMATCH]  how=deal_ref_key_erp ref_match=True number=АТ00-000024
+    deal_ref_key_erp=7d398af8-21ca-11f1-8bd7-b42e991a1961
+    olymp_lines=3 no_erp=0
+      [-Z-] 29a2f35e-236a-11f0-8bb8-b42e991a1961 oq=20.0 mq=None docs= | Синхронный бесколлекторный электродвигатель с пост
+      [O--] 4600a433-a340-11f0-8bd3-b42e991a1961 oq=None mq=None docs= | 
+      ! ORDER_NOT_IN_OLYMP 29a2f35e-236a-11f0-8bb8-b42e991a1961 :: GUID в заказе, нет в Olymp
+      ! ORDER_NOT_SHIPPED 29a2f35e-236a-11f0-8bb8-b42e991a1961 :: в заказе 20.0, на склад не пришло
+      ! OLYMP_NOT_IN_ORDER 4600a433-a340-11f0-8bd3-b42e991a1961 :: GUID в Olymp, нет в заказе
+
+### СКД-822-251015  [MISMATCH]  how=deal_ref_key_erp ref_match=True number=АТ00-000026
+    deal_ref_key_erp=a717fd8f-22c9-11f1-8bd7-b42e991a1961
+    olymp_lines=4 no_erp=0
+      [-Z-] 29a2f35e-236a-11f0-8bb8-b42e991a1961 oq=20.0 mq=None docs= | Синхронный бесколлекторный электродвигатель с пост
+      [O--] 61bd4ce4-a340-11f0-8bd3-b42e991a1961 oq=None mq=None docs= | 
+      ! ORDER_NOT_IN_OLYMP 29a2f35e-236a-11f0-8bb8-b42e991a1961 :: GUID в заказе, нет в Olymp
+      ! ORDER_NOT_SHIPPED 29a2f35e-236a-11f0-8bb8-b42e991a1961 :: в заказе 20.0, на склад не пришло
+      ! OLYMP_NOT_IN_ORDER 61bd4ce4-a340-11f0-8bd3-b42e991a1961 :: GUID в Olymp, нет в заказе
+
+### СКД-823-251015  [OK]  how=deal_ref_key_erp ref_match=True number=АТ00-000028
+    deal_ref_key_erp=82d8b800-2c3f-11f1-8bd7-b42e991a1961
+    olymp_lines=5 no_erp=0
+      [OZ-] 4600a433-a340-11f0-8bd3-b42e991a1961 oq=7.0 mq=None docs= | Синхронный бесколлекторный электродвигатель с пост
+      ! ORDER_NOT_SHIPPED 4600a433-a340-11f0-8bd3-b42e991a1961 :: в заказе 7.0, на склад не пришло
+
+### СКД-825-251015  [NOT_BY_REF]  how=number:СКД-825-251 ref_match=False number=СКД-825-251
+    deal_ref_key_erp=0dd393a3-60cd-11f1-8bdb-503eaa0f5bf0
+    olymp_lines=1 no_erp=0
+      [-Z-] 9d7bd517-a339-11f0-8bd3-b42e991a1961 oq=20.0 mq=None docs= | Синхронный бесколлекторный электродвигатель с пост
+      [O--] b2f8063e-a339-11f0-8bd3-b42e991a1961 oq=None mq=None docs= | 
+      ! ORDER_FOUND_NOT_BY_REF  :: заказ СКД-825-251 найден как number:СКД-825-251, ref не совпал с Olymp
+      ! ORDER_NOT_IN_OLYMP 9d7bd517-a339-11f0-8bd3-b42e991a1961 :: GUID в заказе, нет в Olymp
+      ! ORDER_NOT_SHIPPED 9d7bd517-a339-11f0-8bd3-b42e991a1961 :: в заказе 20.0, на склад не пришло
+      ! OLYMP_NOT_IN_ORDER b2f8063e-a339-11f0-8bd3-b42e991a1961 :: GUID в Olymp, нет в заказе
+
+### СКД-826-251015  [NOT_BY_REF]  how=number:СКД-826-251 ref_match=False number=СКД-826-251
+    deal_ref_key_erp=d09a6533-60cc-11f1-8bdb-503eaa0f5bf0
+    olymp_lines=3 no_erp=0
+      [--M] 9d7bd517-a339-11f0-8bd3-b42e991a1961 oq=None mq=28.0 docs=ПК00-000322,ПК00-000413,ПК00-000428 | Синхронный бесколлекторный электродвигатель с пост
+      [OZ-] b2f8063e-a339-11f0-8bd3-b42e991a1961 oq=20.0 mq=None docs= | Синхронный бесколлекторный электродвигатель с пост
+      ! ORDER_FOUND_NOT_BY_REF  :: заказ СКД-826-251 найден как number:СКД-826-251, ref не совпал с Olymp
+      ! MOVE_NOT_IN_ORDER 9d7bd517-a339-11f0-8bd3-b42e991a1961 :: на склад пришло (qty 28.0), нет в заказе
+      ! MOVE_NOT_IN_OLYMP 9d7bd517-a339-11f0-8bd3-b42e991a1961 :: на склад пришло (qty 28.0), нет в Olymp
+      ! ORDER_NOT_SHIPPED b2f8063e-a339-11f0-8bd3-b42e991a1961 :: в заказе 20.0, на склад не пришло
+
+### СКД-827-251015  [OK]  how=deal_ref_key_erp ref_match=True number=АТЦБ-000002
+    deal_ref_key_erp=0afe2827-58a7-11f1-8bda-503eaa0f5bf0
+    olymp_lines=2 no_erp=0
+      [OZ-] b2f8063e-a339-11f0-8bd3-b42e991a1961 oq=19.0 mq=None docs= | Синхронный бесколлекторный электродвигатель с пост
+      ! ORDER_NOT_SHIPPED b2f8063e-a339-11f0-8bd3-b42e991a1961 :: в заказе 19.0, на склад не пришло
+
+### СКД-828-251015  [MISMATCH]  how=deal_ref_key_erp ref_match=True number=АТ00-000025
+    deal_ref_key_erp=600c579f-21cb-11f1-8bd7-b42e991a1961
+    olymp_lines=5 no_erp=0
+      [-Z-] 06d28302-1003-11ee-8b5b-b42e991a1961 oq=20.0 mq=None docs= | 
+      [O--] b2f8063e-a339-11f0-8bd3-b42e991a1961 oq=None mq=None docs= | 
+      ! ORDER_NOT_IN_OLYMP 06d28302-1003-11ee-8b5b-b42e991a1961 :: GUID в заказе, нет в Olymp
+      ! ORDER_NOT_SHIPPED 06d28302-1003-11ee-8b5b-b42e991a1961 :: в заказе 20.0, на склад не пришло
+      ! OLYMP_NOT_IN_ORDER b2f8063e-a339-11f0-8bd3-b42e991a1961 :: GUID в Olymp, нет в заказе
+
+### СКД-829-251015  [MISMATCH]  how=deal_ref_key_erp ref_match=True number=АТ00-000027
+    deal_ref_key_erp=eb461379-27ea-11f1-8bd7-b42e991a1961
+    olymp_lines=1 no_erp=0
+      [-Z-] 06d28302-1003-11ee-8b5b-b42e991a1961 oq=20.0 mq=None docs= | 
+      [O--] b2f8063e-a339-11f0-8bd3-b42e991a1961 oq=None mq=None docs= | 
+      ! ORDER_NOT_IN_OLYMP 06d28302-1003-11ee-8b5b-b42e991a1961 :: GUID в заказе, нет в Olymp
+      ! ORDER_NOT_SHIPPED 06d28302-1003-11ee-8b5b-b42e991a1961 :: в заказе 20.0, на склад не пришло
+      ! OLYMP_NOT_IN_ORDER b2f8063e-a339-11f0-8bd3-b42e991a1961 :: GUID в Olymp, нет в заказе
+
+### СКД-830-251015  [MISMATCH]  how=deal_ref_key_erp ref_match=True number=АТ00-000030
+    deal_ref_key_erp=4e69c3f0-2e6b-11f1-8bd8-b42e991a1961
+    olymp_lines=2 no_erp=0
+      [-Z-] 06d28302-1003-11ee-8b5b-b42e991a1961 oq=10.0 mq=None docs= | 
+      [O--] b2f8063e-a339-11f0-8bd3-b42e991a1961 oq=None mq=None docs= | 
+      ! ORDER_NOT_IN_OLYMP 06d28302-1003-11ee-8b5b-b42e991a1961 :: GUID в заказе, нет в Olymp
+      ! ORDER_NOT_SHIPPED 06d28302-1003-11ee-8b5b-b42e991a1961 :: в заказе 10.0, на склад не пришло
+      ! OLYMP_NOT_IN_ORDER b2f8063e-a339-11f0-8bd3-b42e991a1961 :: GUID в Olymp, нет в заказе
+
+### СКД-838-251021  [NOT_BY_REF]  how=number:СКД-838-251 ref_match=False number=СКД-838-251
+    deal_ref_key_erp=d2e591de-60cb-11f1-8bdb-503eaa0f5bf0
+    olymp_lines=1 no_erp=0
+      [O-M] 4600a433-a340-11f0-8bd3-b42e991a1961 oq=None mq=2.0 docs=ПК00-000506 | Синхронный бесколлекторный электродвигатель с пост
+      [-ZM] 61bd4ce4-a340-11f0-8bd3-b42e991a1961 oq=2.0 mq=2.0 docs=ПК00-000317 | Синхронный бесколлекторный электродвигатель с пост
+      ! ORDER_FOUND_NOT_BY_REF  :: заказ СКД-838-251 найден как number:СКД-838-251, ref не совпал с Olymp
+      ! OLYMP_NOT_IN_ORDER 4600a433-a340-11f0-8bd3-b42e991a1961 :: GUID в Olymp, нет в заказе
+      ! MOVE_NOT_IN_ORDER 4600a433-a340-11f0-8bd3-b42e991a1961 :: на склад пришло (qty 2.0), нет в заказе
+      ! ORDER_NOT_IN_OLYMP 61bd4ce4-a340-11f0-8bd3-b42e991a1961 :: GUID в заказе, нет в Olymp
+      ! MOVE_NOT_IN_OLYMP 61bd4ce4-a340-11f0-8bd3-b42e991a1961 :: на склад пришло (qty 2.0), нет в Olymp
+
+### СКД-841-251023  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=1 no_erp=0
+      [O--] 29a2f35e-236a-11f0-8bb8-b42e991a1961 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+
+### СКД-853-251106  [NOT_BY_REF]  how=number:СКД-853-251 ref_match=False number=СКД-853-251
+    deal_ref_key_erp=12984428-60cf-11f1-8bdb-503eaa0f5bf0
+    olymp_lines=3 no_erp=0
+      [OZM] 2be0b9e1-a2ab-11f0-8bd3-b42e991a1961 oq=9.0 mq=9.0 docs=ПК00-000224,ПК00-000282 | Синхронный бесколлекторный электродвигатель с пост
+      ! ORDER_FOUND_NOT_BY_REF  :: заказ СКД-853-251 найден как number:СКД-853-251, ref не совпал с Olymp
+
+### СКД-858-251112  [NOT_BY_REF]  how=number:СКД-858-251 ref_match=False number=СКД-858-251
+    deal_ref_key_erp=
+    olymp_lines=1 no_erp=0
+      [-ZM] 9b9e6a16-a2a9-11f0-8bd3-b42e991a1961 oq=2.0 mq=2.0 docs=АТ00-000228 | Синхронный бесколлекторный электродвигатель с пост
+      [O--] c79e5a84-2042-11f0-8bb7-b42e991a1961 oq=None mq=None docs= | 
+      ! ORDER_FOUND_NOT_BY_REF  :: заказ СКД-858-251 найден как number:СКД-858-251, ref не совпал с Olymp
+      ! ORDER_NOT_IN_OLYMP 9b9e6a16-a2a9-11f0-8bd3-b42e991a1961 :: GUID в заказе, нет в Olymp
+      ! MOVE_NOT_IN_OLYMP 9b9e6a16-a2a9-11f0-8bd3-b42e991a1961 :: на склад пришло (qty 2.0), нет в Olymp
+      ! OLYMP_NOT_IN_ORDER c79e5a84-2042-11f0-8bb7-b42e991a1961 :: GUID в Olymp, нет в заказе
+
+### СКД-859-251112  [NOT_BY_REF]  how=number:СКД-859-251 ref_match=False number=СКД-859-251
+    deal_ref_key_erp=
+    olymp_lines=1 no_erp=0
+      [-ZM] 9b9e6a16-a2a9-11f0-8bd3-b42e991a1961 oq=1.0 mq=1.0 docs=АТ00-000228 | Синхронный бесколлекторный электродвигатель с пост
+      [O--] c79e5a84-2042-11f0-8bb7-b42e991a1961 oq=None mq=None docs= | 
+      ! ORDER_FOUND_NOT_BY_REF  :: заказ СКД-859-251 найден как number:СКД-859-251, ref не совпал с Olymp
+      ! ORDER_NOT_IN_OLYMP 9b9e6a16-a2a9-11f0-8bd3-b42e991a1961 :: GUID в заказе, нет в Olymp
+      ! MOVE_NOT_IN_OLYMP 9b9e6a16-a2a9-11f0-8bd3-b42e991a1961 :: на склад пришло (qty 1.0), нет в Olymp
+      ! OLYMP_NOT_IN_ORDER c79e5a84-2042-11f0-8bb7-b42e991a1961 :: GUID в Olymp, нет в заказе
+
+### СКД-860-251112  [OK]  how=deal_ref_key_erp ref_match=True number=АТ00-000029
+    deal_ref_key_erp=d92d6340-2dcd-11f1-8bd8-b42e991a1961
+    olymp_lines=1 no_erp=0
+      [OZ-] 9b9e6a16-a2a9-11f0-8bd3-b42e991a1961 oq=1.0 mq=None docs= | Синхронный бесколлекторный электродвигатель с пост
+      ! ORDER_NOT_SHIPPED 9b9e6a16-a2a9-11f0-8bd3-b42e991a1961 :: в заказе 1.0, на склад не пришло
+
+### СКД-861-251113  [NOT_BY_REF]  how=number:СКД-861-251 ref_match=False number=СКД-861-251
+    deal_ref_key_erp=934c7e6c-60cf-11f1-8bdb-503eaa0f5bf0
+    olymp_lines=1 no_erp=0
+      [OZM] 9b9e6a16-a2a9-11f0-8bd3-b42e991a1961 oq=2.0 mq=2.0 docs=ПК00-000299 | Синхронный бесколлекторный электродвигатель с пост
+      ! ORDER_FOUND_NOT_BY_REF  :: заказ СКД-861-251 найден как number:СКД-861-251, ref не совпал с Olymp
+
+### СКД-873-251128  [OK]  how=deal_ref_key_erp ref_match=True number=ПК00-000027
+    deal_ref_key_erp=6aa30b2e-3af9-11f1-8bd9-b42e991a1961
+    olymp_lines=3 no_erp=0
+      [OZ-] 167eba47-a349-11f0-8bd3-b42e991a1961 oq=4.0 mq=None docs= | Синхронный бесколлекторный электродвигатель с пост
+      ! ORDER_NOT_SHIPPED 167eba47-a349-11f0-8bd3-b42e991a1961 :: в заказе 4.0, на склад не пришло
+
+### СКД-884-251209  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=494e6959-6a11-11f1-8bdb-503eaa0f5bf0
+    olymp_lines=1 no_erp=0
+      [O--] 402b95da-3bba-11f0-8bbb-503eaa0f5bf0 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_REF404  :: deal_ref_key_erp есть, но заказа в 1С нет
+
+### СКД-885-251210  [NOT_BY_REF]  how=number:СКД-885-251 ref_match=False number=СКД-885-251
+    deal_ref_key_erp=872be35f-60ce-11f1-8bdb-503eaa0f5bf0
+    olymp_lines=1 no_erp=0
+      [OZM] d888ef91-a2ac-11f0-8bd3-b42e991a1961 oq=4.0 mq=4.0 docs=ПК00-000370 | Синхронный бесколлекторный электродвигатель с пост
+      ! ORDER_FOUND_NOT_BY_REF  :: заказ СКД-885-251 найден как number:СКД-885-251, ref не совпал с Olymp
+
+### СКД-889-251212  [OK]  how=deal_ref_key_erp ref_match=True number=ПК00-000028
+    deal_ref_key_erp=9382a064-42d5-11f1-8bd9-b42e991a1961
+    olymp_lines=8 no_erp=0
+      [OZ-] f9cfb949-9f46-11f0-8bd2-b42e991a1961 oq=7.0 mq=None docs= | Синхронный бесколлекторный электродвигатель с пост
+      ! ORDER_NOT_SHIPPED f9cfb949-9f46-11f0-8bd2-b42e991a1961 :: в заказе 7.0, на склад не пришло
+
+### СКД-910-260115  [NOT_BY_REF]  how=number:СКД-910-260 ref_match=False number=СКД-910-260
+    deal_ref_key_erp=ca7395c9-27e9-11f1-8bd7-b42e991a1961
+    olymp_lines=1 no_erp=0
+      [OZM] 4f02787c-a341-11f0-8bd3-b42e991a1961 oq=1.0 mq=1.0 docs=АТ00-000341 | Синхронный бесколлекторный электродвигатель с пост
+      ! ORDER_FOUND_NOT_BY_REF  :: заказ СКД-910-260 найден как number:СКД-910-260, ref не совпал с Olymp
+
+### СКД-912-260116  [MISMATCH]  how=deal_ref_key_erp ref_match=True number=ПК00-000024
+    deal_ref_key_erp=fd31e024-42de-11f1-8bd9-b42e991a1961
+    olymp_lines=1 no_erp=0
+      [-Z-] 176fbac7-ab3e-11f0-8bd3-b42e991a1961 oq=26.0 mq=None docs= | Синхронный бесколлекторный электродвигатель с пост
+      [O--] fd7707fa-5973-11f0-8bc1-503eaa0f5bf0 oq=None mq=None docs= | 
+      ! ORDER_NOT_IN_OLYMP 176fbac7-ab3e-11f0-8bd3-b42e991a1961 :: GUID в заказе, нет в Olymp
+      ! ORDER_NOT_SHIPPED 176fbac7-ab3e-11f0-8bd3-b42e991a1961 :: в заказе 26.0, на склад не пришло
+      ! OLYMP_NOT_IN_ORDER fd7707fa-5973-11f0-8bc1-503eaa0f5bf0 :: GUID в Olymp, нет в заказе
+
+### СКД-913-260116  [OK]  how=deal_ref_key_erp ref_match=True number=СКД-913-260
+    deal_ref_key_erp=78831da6-fc1b-11f0-8bd6-b42e991a1961
+    olymp_lines=1 no_erp=0
+      [OZ-] 2be0b9e1-a2ab-11f0-8bd3-b42e991a1961 oq=21.0 mq=None docs= | Синхронный бесколлекторный электродвигатель с пост
+      ! ORDER_NOT_SHIPPED 2be0b9e1-a2ab-11f0-8bd3-b42e991a1961 :: в заказе 21.0, на склад не пришло
+
+### СКД-914-260119  [OK]  how=deal_ref_key_erp ref_match=True number=ПК00-000027
+    deal_ref_key_erp=6279d19e-4450-11f1-8bd9-b42e991a1961
+    olymp_lines=5 no_erp=0
+      [OZ-] 02c0e17d-a2ab-11f0-8bd3-b42e991a1961 oq=2.0 mq=None docs= | Синхронный бесколлекторный электродвигатель с пост
+      [OZ-] 1ee461b0-a2ae-11f0-8bd3-b42e991a1961 oq=1.0 mq=None docs= | Синхронный бесколлекторный электродвигатель с пост
+      [OZ-] 2e1906ce-a338-11f0-8bd3-b42e991a1961 oq=2.0 mq=None docs= | Синхронный бесколлекторный электродвигатель с пост
+      ! ORDER_NOT_SHIPPED 02c0e17d-a2ab-11f0-8bd3-b42e991a1961 :: в заказе 2.0, на склад не пришло
+      ! ORDER_NOT_SHIPPED 1ee461b0-a2ae-11f0-8bd3-b42e991a1961 :: в заказе 1.0, на склад не пришло
+      ! ORDER_NOT_SHIPPED 2e1906ce-a338-11f0-8bd3-b42e991a1961 :: в заказе 2.0, на склад не пришло
+
+### СКД-915-260120  [OK]  how=deal_ref_key_erp ref_match=True number=АТ00-000014
+    deal_ref_key_erp=d5c042b4-2ca3-11f1-8bd8-b42e991a1961
+    olymp_lines=2 no_erp=0
+      [OZ-] 2be0b9e1-a2ab-11f0-8bd3-b42e991a1961 oq=10.0 mq=None docs= | Синхронный бесколлекторный электродвигатель с пост
+      [OZ-] 4b948371-a2ae-11f0-8bd3-b42e991a1961 oq=11.0 mq=None docs= | Синхронный бесколлекторный электродвигатель с пост
+      ! ORDER_NOT_SHIPPED 2be0b9e1-a2ab-11f0-8bd3-b42e991a1961 :: в заказе 10.0, на склад не пришло
+      ! ORDER_NOT_SHIPPED 4b948371-a2ae-11f0-8bd3-b42e991a1961 :: в заказе 11.0, на склад не пришло
+
+### СКД-917-260121  [OK]  how=deal_ref_key_erp ref_match=True number=ПК00-000026
+    deal_ref_key_erp=0e8dfdaa-4450-11f1-8bd9-b42e991a1961
+    olymp_lines=3 no_erp=0
+      [OZ-] 33ecff06-a2aa-11f0-8bd3-b42e991a1961 oq=5.0 mq=None docs= | Синхронный бесколлекторный электродвигатель с пост
+      ! ORDER_NOT_SHIPPED 33ecff06-a2aa-11f0-8bd3-b42e991a1961 :: в заказе 5.0, на склад не пришло
+
+### СКД-921-260123  [OK]  how=deal_ref_key_erp ref_match=True number=СКД-921-260
+    deal_ref_key_erp=fe008826-fc1a-11f0-8bd6-b42e991a1961
+    olymp_lines=1 no_erp=0
+      [OZ-] ab4e0f32-a341-11f0-8bd3-b42e991a1961 oq=19.0 mq=None docs= | Синхронный бесколлекторный электродвигатель с пост
+      ! ORDER_NOT_SHIPPED ab4e0f32-a341-11f0-8bd3-b42e991a1961 :: в заказе 19.0, на склад не пришло
+
+### СКД-922-260123  [OK]  how=deal_ref_key_erp ref_match=True number=АТЦБ-000019
+    deal_ref_key_erp=f95758ca-42e9-11f1-8bd9-b42e991a1961
+    olymp_lines=1 no_erp=0
+      [OZ-] 459d2c31-48f7-11f0-8bbf-503eaa0f5bf0 oq=1.0 mq=None docs= | Синхронный бесколлекторный электродвигатель с пост
+      ! ORDER_NOT_SHIPPED 459d2c31-48f7-11f0-8bbf-503eaa0f5bf0 :: в заказе 1.0, на склад не пришло
+
+### СКД-930-260202  [NOT_FOUND]  how= ref_match=False number=
+    deal_ref_key_erp=
+    olymp_lines=1 no_erp=0
+      [O--] 3e5546d3-a339-11f0-8bd3-b42e991a1961 oq=None mq=None docs= | 
+      ! ORDER_NOT_FOUND_NOREF  :: нет deal_ref_key_erp и заказ не найден
+
+### СКД-936-260206  [OK]  how=deal_ref_key_erp ref_match=True number=ПК00-000028
+    deal_ref_key_erp=7d015935-4451-11f1-8bd9-b42e991a1961
+    olymp_lines=1 no_erp=0
+      [OZ-] f1e05619-a33f-11f0-8bd3-b42e991a1961 oq=2.0 mq=None docs= | Синхронный бесколлекторный электродвигатель с пост
+      ! ORDER_NOT_SHIPPED f1e05619-a33f-11f0-8bd3-b42e991a1961 :: в заказе 2.0, на склад не пришло
+
+### СКД-937-260206  [OK]  how=deal_ref_key_erp ref_match=True number=ПК00-000029
+    deal_ref_key_erp=98315e52-4451-11f1-8bd9-b42e991a1961
+    olymp_lines=2 no_erp=0
+      [OZ-] 459d2c31-48f7-11f0-8bbf-503eaa0f5bf0 oq=4.0 mq=None docs= | Синхронный бесколлекторный электродвигатель с пост
+      ! ORDER_NOT_SHIPPED 459d2c31-48f7-11f0-8bbf-503eaa0f5bf0 :: в заказе 4.0, на склад не пришло
+
+### СКД-938-260209  [OK]  how=deal_ref_key_erp ref_match=True number=ПК00-000021
+    deal_ref_key_erp=fe336105-318e-11f1-8bd8-b42e991a1961
+    olymp_lines=1 no_erp=0
+      [OZ-] eda1b8e1-a2ac-11f0-8bd3-b42e991a1961 oq=10.0 mq=None docs= | Синхронный бесколлекторный электродвигатель с пост
+      ! ORDER_NOT_SHIPPED eda1b8e1-a2ac-11f0-8bd3-b42e991a1961 :: в заказе 10.0, на склад не пришло
+
+### СКД-944-260210  [MISMATCH]  how=deal_ref_key_erp ref_match=True number=АТ00-000031
+    deal_ref_key_erp=6e001dbb-318e-11f1-8bd8-b42e991a1961
+    olymp_lines=2 no_erp=0
+      [-Z-] 7896b4a6-ce8b-11f0-8bd5-b42e991a1961 oq=12.0 mq=None docs= | Синхронный бесколлекторный электродвигатель с пост
+      [O--] ed7c3f6b-005e-11f1-8bd6-b42e991a1961 oq=None mq=None docs= | 
+      ! ORDER_NOT_IN_OLYMP 7896b4a6-ce8b-11f0-8bd5-b42e991a1961 :: GUID в заказе, нет в Olymp
+      ! ORDER_NOT_SHIPPED 7896b4a6-ce8b-11f0-8bd5-b42e991a1961 :: в заказе 12.0, на склад не пришло
+      ! OLYMP_NOT_IN_ORDER ed7c3f6b-005e-11f1-8bd6-b42e991a1961 :: GUID в Olymp, нет в заказе
+
+### СКД-955-260218  [MISMATCH]  how=deal_ref_key_erp ref_match=True number=СКД-955-260
+    deal_ref_key_erp=b26b08c6-0d7b-11f1-8bd6-b42e991a1961
+    olymp_lines=23 no_erp=0
+      [O--] 6d94c5cd-1ea3-11f0-8bb7-b42e991a1961 oq=None mq=None docs= | 
+      [OZM] fd7707fa-5973-11f0-8bc1-503eaa0f5bf0 oq=1548.0 mq=172.0 docs=АТ00-000720,ПК00-001789,ПК00-001890,ПК00 | Синхронный бесколлекторный электродвигатель с пост
+      ! OLYMP_NOT_IN_ORDER 6d94c5cd-1ea3-11f0-8bb7-b42e991a1961 :: GUID в Olymp, нет в заказе
+      ! QTY_MOVE_LT_ORDER fd7707fa-5973-11f0-8bc1-503eaa0f5bf0 :: склад 172.0 < заказ 1548.0 (частично)
+
+### СКД-956-260218  [MISMATCH]  how=deal_ref_key_erp ref_match=True number=ПКЦБ-000031
+    deal_ref_key_erp=cd2914ac-4dcf-11f1-8bd9-b42e991a1961
+    olymp_lines=14 no_erp=0
+      [OZ-] 5245dd9e-596f-11f0-8bc1-503eaa0f5bf0 oq=662.0 mq=None docs= | Синхронный бесколлекторный электродвигатель с пост
+      [-Z-] ce38011e-b483-11f0-8bd3-b42e991a1961 oq=166.0 mq=None docs= | Синхронный бесколлекторный электродвигатель с пост
+      ! ORDER_NOT_SHIPPED 5245dd9e-596f-11f0-8bc1-503eaa0f5bf0 :: в заказе 662.0, на склад не пришло
+      ! ORDER_NOT_IN_OLYMP ce38011e-b483-11f0-8bd3-b42e991a1961 :: GUID в заказе, нет в Olymp
+      ! ORDER_NOT_SHIPPED ce38011e-b483-11f0-8bd3-b42e991a1961 :: в заказе 166.0, на склад не пришло
+
+### СКД-964-260227  [NOT_BY_REF]  how=number:СКД-964-260 ref_match=False number=СКД-964-260
+    deal_ref_key_erp=15d6ac6e-2818-11f1-8bd7-b42e991a1961
+    olymp_lines=2 no_erp=0
+      [OZ-] e6420cf3-cfae-11f0-8bd5-b42e991a1961 oq=500.0 mq=None docs= | Крышка (согласно 3Д модели)
+      [OZ-] eeb1b4c3-cfae-11f0-8bd5-b42e991a1961 oq=500.0 mq=None docs= | Корпус (согласно 3Д модели)
+      ! ORDER_FOUND_NOT_BY_REF  :: заказ СКД-964-260 найден как number:СКД-964-260, ref не совпал с Olymp
+      ! ORDER_NOT_SHIPPED e6420cf3-cfae-11f0-8bd5-b42e991a1961 :: в заказе 500.0, на склад не пришло
+      ! ORDER_NOT_SHIPPED eeb1b4c3-cfae-11f0-8bd5-b42e991a1961 :: в заказе 500.0, на склад не пришло
+
+### СКД-974-260306  [OK]  how=deal_ref_key_erp ref_match=True number=СКД-974-260
+    deal_ref_key_erp=467800ff-1c4b-11f1-8bd6-b42e991a1961
+    olymp_lines=1 no_erp=0
+      [OZM] 2e1906ce-a338-11f0-8bd3-b42e991a1961 oq=1.0 mq=1.0 docs=ПК00-001145 | Синхронный бесколлекторный электродвигатель с пост
+
+### СКД-975-260310  [OK]  how=deal_ref_key_erp ref_match=True number=СКД-975-260
+    deal_ref_key_erp=ce6bc639-2784-11f1-8bd7-b42e991a1961
+    olymp_lines=2 no_erp=0
+      [OZM] 9b9e6a16-a2a9-11f0-8bd3-b42e991a1961 oq=2.0 mq=2.0 docs=АТЦБ-000802,ПКЦБ-002415 | Синхронный бесколлекторный электродвигатель с пост
+
+### СКД-976-260312  [OK]  how=deal_ref_key_erp ref_match=True number=СКД-976-260
+    deal_ref_key_erp=d2b34055-26a8-11f1-8bd7-b42e991a1961
+    olymp_lines=1 no_erp=0
+      [OZ-] 90edf5ca-9f53-11f0-8bd2-b42e991a1961 oq=4.0 mq=None docs= | Синхронный бесколлекторный электродвигатель с пост
+      ! ORDER_NOT_SHIPPED 90edf5ca-9f53-11f0-8bd2-b42e991a1961 :: в заказе 4.0, на склад не пришло
+
+### СКД-993-260330  [OK]  how=deal_ref_key_erp ref_match=True number=СКД-993-260
+    deal_ref_key_erp=870a382a-2d94-11f1-8bd8-b42e991a1961
+    olymp_lines=1 no_erp=0
+      [OZ-] eda1b8e1-a2ac-11f0-8bd3-b42e991a1961 oq=31.0 mq=None docs= | Синхронный бесколлекторный электродвигатель с пост
+      ! ORDER_NOT_SHIPPED eda1b8e1-a2ac-11f0-8bd3-b42e991a1961 :: в заказе 31.0, на склад не пришло
+
+### СКД-997-260401  [OK]  how=deal_ref_key_erp ref_match=True number=СКД-997-260
+    deal_ref_key_erp=56aeeb49-3885-11f1-8bd9-b42e991a1961
+    olymp_lines=3 no_erp=0
+      [OZ-] 3e5546d3-a339-11f0-8bd3-b42e991a1961 oq=5.0 mq=None docs= | Синхронный бесколлекторный электродвигатель с пост
+      [OZ-] 459d2c31-48f7-11f0-8bbf-503eaa0f5bf0 oq=9.0 mq=None docs= | Синхронный бесколлекторный электродвигатель с пост
+      [OZ-] 4b948371-a2ae-11f0-8bd3-b42e991a1961 oq=5.0 mq=None docs= | Синхронный бесколлекторный электродвигатель с пост
+      ! ORDER_NOT_SHIPPED 3e5546d3-a339-11f0-8bd3-b42e991a1961 :: в заказе 5.0, на склад не пришло
+      ! ORDER_NOT_SHIPPED 459d2c31-48f7-11f0-8bbf-503eaa0f5bf0 :: в заказе 9.0, на склад не пришло
+      ! ORDER_NOT_SHIPPED 4b948371-a2ae-11f0-8bd3-b42e991a1961 :: в заказе 5.0, на склад не пришло
